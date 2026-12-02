@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Viaje Europa 2027 · Semana Santa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/theme.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="site-header trip-hero">
+        <div class="trip-hero-copy">
+          <p class="eyebrow">Bitácora de ruta · 2027</p>
+          <h1>Europa en <span>Semana Santa</span>,<br />con el Papa y Barcelona</h1>
+          <p class="lede" id="lede">Cargando fechas…</p>
+          <a class="trip-pulse" id="trip-pulse" href="#" aria-live="polite">
+            <strong id="trip-countdown">21 días</strong>
+            <span id="trip-countdown-label">para empezar la ruta</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <div class="traveler-filter">
+            <p class="filter-label">¿De quién quieres ver el plan? <span class="filter-hint">Puedes elegir varias personas</span></p>
+            <ul class="travelers" id="travelers" aria-label="Filtro por viajero"></ul>
+            <p class="filter-status" id="filter-status"></p>
+          </div>
+        </div>
+        <figure class="trip-hero-photo">
+          <img src="./img/san-pedro.jpg" alt="Basílica de San Pedro en el Vaticano" />
+          <figcaption>
+            <span>Roma</span>
+            <i aria-hidden="true"></i>
+            <span>Florencia</span>
+            <i aria-hidden="true"></i>
+            <span>Milán</span>
+            <i aria-hidden="true"></i>
+            <span>Barcelona</span>
+          </figcaption>
+        </figure>
+      </header>
+
+      <div class="legend">
+        <span><span class="badge inferred">Horario inferido</span> estimado</span>
+        <span><span class="badge partial">No todos van</span> participantes parciales</span>
+        <span><span class="badge ready">Listo</span> reserva/entrada OK</span>
+        <span><span class="badge needs_reservation">Hay que reservar</span></span>
+        <span><span class="badge needs_ticket">Falta comprar entrada</span></span>
+        <span><span class="badge walk_in">Sin reserva</span> entrada libre</span>
+        <span><span class="badge flag flag-high">revisar</span> riesgo / pendiente</span>
+      </div>
+
+      <section class="booking-ladder" id="booking-ladder" hidden>
+        <div class="route-heading">
+          <p class="eyebrow">Qué reservar y cuándo</p>
+          <h2>Ventanas que sí tienen fecha</h2>
+        </div>
+        <ol id="booking-ladder-list"></ol>
+      </section>
+
+      <div class="route-heading">
+        <p class="eyebrow">La ruta completa</p>
+        <h2>Veintiún días, parada por parada</h2>
+      </div>
+      <ol class="day-list" id="day-list"></ol>
+
+      <footer class="site-footer">
+        Fuentes: e-tickets Avianca (reserva AMDZQR), plan del viaje y validación de tours en Civitatis (2 dic 2026).
+        Horarios de Semana Santa 2027 aún no publicados por el Vaticano: se usan los de 2026.
+        Foto de portada: Basílica de San Pedro, Wikimedia Commons. Mapas Leaflet + OpenStreetMap.
+      </footer>
+    </main>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
