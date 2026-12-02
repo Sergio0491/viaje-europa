@@ -63,6 +63,13 @@
         "linkLabel": "Ver tours en Civitatis"
       },
       {
+        "when": "Apenas abra la venta",
+        "title": "Entradas FC Barcelona vs Sevilla (Camp Nou, domingo 4 abr 2027)",
+        "detail": "Partido de La Liga en el Camp Nou. Horario y precio por anunciar. Comprar las tres entradas juntas.",
+        "href": "https://www.fcbarcelona.es/es/football/primer-equipo/calendario",
+        "linkLabel": "Ver calendario del Barça"
+      },
+      {
         "when": "Unos 60 días antes (≈ 20 ene 2027)",
         "title": "Museos Vaticanos, Sagrada Familia y terrazas del Duomo de Milán",
         "detail": "Son los cupos que más se agotan en Semana Santa.",
@@ -3139,9 +3146,9 @@
       "dayIndex": 13,
       "dayLabel": "Día 13",
       "weekday": "sábado",
-      "title": "Free tour, Última Cena y San Ambrosio",
-      "city": "Milán",
-      "summary": "Free tour de Milán (pasa por el Castillo Sforzesco por fuera), Última Cena guiada y Basílica de San Ambrosio.",
+      "title": "Free tour, Última Cena y vuelo a Barcelona",
+      "city": "Milán → Barcelona",
+      "summary": "Free tour de Milán y Última Cena guiada por la mañana y temprano en la tarde. Taxi a Linate y vuelo directo a Barcelona: se duerme en casa de la hija.",
       "mapCenter": {
         "name": "Santa Maria delle Grazie (Última Cena)",
         "query": "Santa Maria delle Grazie, Milano",
@@ -3149,8 +3156,8 @@
         "lng": 9.1706
       },
       "hotel": {
-        "name": "Milán: hotel por elegir (3 opciones)",
-        "group": "Milán (Centrale)"
+        "name": "Casa de la hija de doña Bernarda",
+        "group": "Casa de la hija (Barcelona)"
       },
       "events": [
         {
@@ -3333,26 +3340,31 @@
         },
         {
           "id": "2027-04-03-03",
-          "start": "16:15",
-          "end": "17:15",
+          "start": "15:50",
+          "end": "16:30",
           "inferred": true,
-          "title": "Basílica de San Ambrosio",
-          "category": "visita",
+          "title": "Taxi al hotel: recoger maletas y check-out",
+          "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Basílica del siglo IV con el altar de oro (Pala d'Oro). Sin guía: entrada libre. Si doña Bernarda se cansa, se puede saltar.",
-          "from": null,
+          "description": "Recoger el equipaje y hacer check-out en el hotel de Milán.",
+          "from": {
+            "name": "Santa Maria delle Grazie (Última Cena)",
+            "query": "Santa Maria delle Grazie, Milano",
+            "lat": 45.466,
+            "lng": 9.1706
+          },
           "to": {
-            "name": "Basílica de San Ambrosio",
-            "query": "Basilica di Sant'Ambrogio, Milano",
-            "lat": 45.4658,
-            "lng": 9.1738
+            "name": "Hotel en Milán (cerca de Centrale, por elegir)",
+            "query": "Via Boscovich 57, Milano",
+            "lat": 45.4793,
+            "lng": 9.209
           },
           "travel": {
-            "mode": "metro",
-            "durationMin": 15,
-            "notes": "Metro línea 2 hasta Sant'Ambrogio, unos 15 min.",
+            "mode": "taxi",
+            "durationMin": 25,
+            "notes": "Taxi desde Santa Maria delle Grazie al hotel cerca de Centrale, unos 25 min.",
             "inferred": true
           },
           "participants": [
@@ -3372,60 +3384,25 @@
               "going": true
             }
           ],
-          "bookingStatus": "walk_in",
-          "bookingDetail": "Entrada libre, sin reserva.",
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
           "costs": [],
           "reservation": "",
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        }
-      ],
-      "foodBudgetEUR": 30,
-      "dayFlags": [],
-      "dayEssentials": {
-        "bring": [
-          "Documento de identidad (Última Cena)",
-          "Agua",
-          "Calzado cómodo"
-        ],
-        "avoid": [
-          "Llevar mochilas grandes a la Última Cena"
-        ]
-      },
-      "perPersonTotalEUR": 88.65,
-      "perPersonTotalCOP": 333501
-    },
-    {
-      "date": "2027-04-04",
-      "dayIndex": 14,
-      "dayLabel": "Día 14",
-      "weekday": "domingo",
-      "title": "Vuelo a Barcelona",
-      "city": "Milán → Barcelona",
-      "summary": "Vuelo directo de Milán a Barcelona y llegada a la casa de la hija de doña Bernarda.",
-      "mapCenter": {
-        "name": "Aeropuerto El Prat (BCN)",
-        "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
-        "lat": 41.2974,
-        "lng": 2.0833
-      },
-      "hotel": {
-        "name": "Casa de la hija de doña Bernarda",
-        "group": "Casa de la hija (Barcelona)"
-      },
-      "events": [
+        },
         {
-          "id": "2027-04-04-00",
-          "start": "09:30",
-          "end": "10:30",
+          "id": "2027-04-03-04",
+          "start": "16:30",
+          "end": "17:15",
           "inferred": true,
-          "title": "Check-out y traslado a Linate",
+          "title": "Taxi a Linate",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Check-out en el hotel de Milán y traslado al aeropuerto con 2 h de margen.",
+          "description": "Llegar a Linate con casi 2 h de margen antes del vuelo.",
           "from": {
             "name": "Hotel en Milán (cerca de Centrale, por elegir)",
             "query": "Via Boscovich 57, Milano",
@@ -3470,9 +3447,9 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
-          "id": "2027-04-04-01",
-          "start": "12:30",
-          "end": "14:45",
+          "id": "2027-04-03-05",
+          "start": "19:00",
+          "end": "21:15",
           "inferred": true,
           "title": "Vuelo directo: Milán Linate → Barcelona",
           "category": "vuelo",
@@ -3485,7 +3462,7 @@
               "message": "Vuelo Milán–Barcelona sin comprar; el horario es estimado."
             }
           ],
-          "description": "Llegar 2 h antes a Linate. Confirmar aerolínea y horario antes de comprar: el horario de este vuelo es estimado. Los tres deben viajar en el mismo vuelo.",
+          "description": "Confirmar aerolínea y horario antes de comprar: el horario de este vuelo es estimado. Los tres deben viajar en el mismo vuelo.",
           "from": {
             "name": "Aeropuerto Linate (LIN)",
             "query": "Aeropuerto Milano Linate",
@@ -3530,9 +3507,9 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
-          "id": "2027-04-04-02",
-          "start": "15:30",
-          "end": "16:30",
+          "id": "2027-04-03-06",
+          "start": "21:30",
+          "end": "22:15",
           "inferred": true,
           "title": "Llegada a Barcelona y traslado a casa de la hija",
           "category": "traslado",
@@ -3591,15 +3568,271 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         }
       ],
+      "foodBudgetEUR": 30,
+      "dayFlags": [],
+      "dayEssentials": {
+        "bring": [
+          "Documento de identidad (Última Cena)",
+          "Pasaportes",
+          "E-tickets del vuelo a Barcelona",
+          "Agua",
+          "Calzado cómodo"
+        ],
+        "avoid": [
+          "Llevar mochilas grandes a la Última Cena"
+        ]
+      },
+      "perPersonTotalEUR": 88.65,
+      "perPersonTotalCOP": 333501
+    },
+    {
+      "date": "2027-04-04",
+      "dayIndex": 14,
+      "dayLabel": "Día 14",
+      "weekday": "domingo",
+      "title": "Partido FC Barcelona vs Sevilla en el Camp Nou",
+      "city": "Barcelona",
+      "summary": "Mañana libre en casa y partido de La Liga en el Spotify Camp Nou el domingo por la noche (horario por anunciar).",
+      "mapCenter": {
+        "name": "Spotify Camp Nou",
+        "query": "Spotify Camp Nou, Barcelona",
+        "lat": 41.3809,
+        "lng": 2.1228
+      },
+      "hotel": {
+        "name": "Casa de la hija de doña Bernarda",
+        "group": "Casa de la hija (Barcelona)"
+      },
+      "events": [
+        {
+          "id": "2027-04-04-00",
+          "start": "10:00",
+          "end": "19:00",
+          "inferred": true,
+          "title": "Mañana y tarde libres en familia",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Día libre antes del partido. Comer en casa o en el barrio antes de salir.",
+          "from": null,
+          "to": {
+            "name": "Casa de la hija de doña Bernarda",
+            "query": "Barcelona centro (dirección por confirmar)",
+            "lat": 41.3874,
+            "lng": 2.1686
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "id": "2027-04-04-01",
+          "start": "19:15",
+          "end": "20:00",
+          "inferred": true,
+          "title": "Traslado al Camp Nou",
+          "category": "traslado",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Salir con margen: en día de partido hay más tráfico y el metro se llena. Llegar con tiempo para la entrada.",
+          "from": {
+            "name": "Casa de la hija de doña Bernarda",
+            "query": "Barcelona centro (dirección por confirmar)",
+            "lat": 41.3874,
+            "lng": 2.1686
+          },
+          "to": {
+            "name": "Spotify Camp Nou",
+            "query": "Spotify Camp Nou, Barcelona",
+            "lat": 41.3809,
+            "lng": 2.1228
+          },
+          "travel": {
+            "mode": "metro",
+            "durationMin": 40,
+            "notes": "Metro o taxi, unos 40 min con tráfico. Confirmar la ruta en Google Maps.",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "id": "2027-04-04-02",
+          "start": "21:00",
+          "end": "23:00",
+          "inferred": true,
+          "title": "Partido FC Barcelona vs Sevilla (La Liga, jornada 30)",
+          "category": "visita",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [
+            {
+              "code": "PARTIDO_ENTRADAS",
+              "severity": "high",
+              "message": "Entradas del partido sin comprar. Comprar en la web oficial del Barça en cuanto abra la venta."
+            },
+            {
+              "code": "PARTIDO_HORARIO",
+              "severity": "medium",
+              "message": "El horario es estimado (21:00). Revisar cuando LaLiga lo confirme."
+            }
+          ],
+          "description": "Partido de La Liga en el Spotify Camp Nou. La fecha ya está en el calendario oficial del Barça; el horario se anuncia pocas semanas antes. Comprar las tres entradas juntas en la web oficial del Barça.",
+          "from": null,
+          "to": {
+            "name": "Spotify Camp Nou",
+            "query": "Spotify Camp Nou, Barcelona",
+            "lat": 41.3809,
+            "lng": 2.1228
+          },
+          "travel": {
+            "mode": "walk",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "needs_reservation",
+          "bookingDetail": "Por comprar. Fecha confirmada (domingo 4 de abril de 2027); horario y precio por anunciar.",
+          "costs": [],
+          "reservation": "3 entradas FC Barcelona vs Sevilla",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "id": "2027-04-04-03",
+          "start": "23:00",
+          "end": "23:45",
+          "inferred": true,
+          "title": "Regreso a casa en taxi",
+          "category": "traslado",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Regreso a la casa de la hija.",
+          "from": {
+            "name": "Spotify Camp Nou",
+            "query": "Spotify Camp Nou, Barcelona",
+            "lat": 41.3809,
+            "lng": 2.1228
+          },
+          "to": {
+            "name": "Casa de la hija de doña Bernarda",
+            "query": "Barcelona centro (dirección por confirmar)",
+            "lat": 41.3874,
+            "lng": 2.1686
+          },
+          "travel": {
+            "mode": "taxi",
+            "durationMin": 30,
+            "notes": "Taxi o metro. Después del partido hay mucha gente: esperar a que baje la multitud.",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        }
+      ],
       "foodBudgetEUR": 20,
       "dayFlags": [],
       "dayEssentials": {
         "bring": [
-          "Pasaportes",
-          "E-tickets del vuelo a Barcelona"
+          "Documento de identidad",
+          "Entradas del partido (impresas o en la app)",
+          "Chamarra para la noche"
         ],
         "avoid": [
-          "Llegar al aeropuerto de Linate sobre la hora del vuelo"
+          "Comprar entradas en reventa sin verificar",
+          "Llegar tarde a la entrada del estadio"
         ]
       },
       "perPersonTotalEUR": 20,
