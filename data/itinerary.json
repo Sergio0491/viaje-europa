@@ -2873,15 +2873,15 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-04-02-00",
-          "start": "08:30",
-          "end": "09:30",
+          "start": "10:15",
+          "end": "11:00",
           "inferred": true,
           "title": "Check-out y traslado al aeropuerto de Florencia",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Check-out en el hotel de Florencia y traslado al aeropuerto con unas 2 h de margen.",
+          "description": "Check-out en el hotel de Florencia y traslado al aeropuerto con casi 2 h de margen antes del vuelo.",
           "from": {
             "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
             "query": "Santa Maria Novella, Firenze",
@@ -2929,10 +2929,10 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-04-02-01",
-          "start": "11:45",
-          "end": "14:00",
+          "start": "12:50",
+          "end": "14:40",
           "inferred": true,
-          "title": "Vuelo directo: Florencia → Barcelona",
+          "title": "Vuelo directo Vueling VY6075: Florencia → Barcelona",
           "category": "vuelo",
           "track": "all",
           "endOfDay": false,
@@ -2940,10 +2940,10 @@
             {
               "code": "VUELO_SIN_COMPRAR",
               "severity": "high",
-              "message": "Vuelo Florencia–Barcelona sin comprar; el horario es estimado y la ruta directa por confirmar."
+              "message": "Vueling VY6075 sin comprar; verificar el horario exacto para el 2 de abril."
             }
           ],
-          "description": "Confirmar que exista vuelo directo en esa fecha; si no lo hay, buscar conexión. Confirmar aerolínea y horario antes de comprar: el horario es estimado. Los tres deben viajar en el mismo vuelo.",
+          "description": "Horario de referencia: 12:50 a 14:40, vigente desde el 28 de marzo de 2027 según Flight.info. Verificar en la web de Vueling antes de comprar. Los tres deben viajar en el mismo vuelo.",
           "from": {
             "name": "Aeropuerto de Florencia Peretola (FLR)",
             "query": "Aeropuerto Firenze Peretola",
@@ -2958,8 +2958,8 @@
           },
           "travel": {
             "mode": "flight",
-            "durationMin": 135,
-            "notes": "Vuelo de unas 2 h 15 min. Horario y aerolínea por confirmar.",
+            "durationMin": 110,
+            "notes": "Vuelo directo de unas 1 h 50 min. Horario de referencia (VY6075), por verificar con Vueling.",
             "inferred": true
           },
           "participants": [
@@ -2980,7 +2980,7 @@
             }
           ],
           "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Vuelo directo Florencia–Barcelona para los tres.",
+          "bookingDetail": "Por comprar. Vueling VY6075, directo Florencia–Barcelona, para los tres.",
           "costs": [],
           "reservation": "",
           "bring": [],
