@@ -43,24 +43,17 @@
       },
       {
         "when": "Ya mismo (la venta de trenes abre unos 4 meses antes)",
-        "title": "Trenes Roma–Florencia y Florencia–Milán",
+        "title": "Tren Roma–Florencia",
         "detail": "Frecciarossa de Trenitalia. Los precios suben al acercarse la fecha.",
         "href": "https://www.trenitalia.com/",
         "linkLabel": "Ver Trenitalia"
       },
       {
         "when": "Ya mismo",
-        "title": "Vuelos internos: Barcelona → Roma y Milán → Barcelona",
-        "detail": "Vuelo directo BCN–FCO (Vueling o ITA) y vuelo directo Linate–Barcelona. Comparar equipaje incluido.",
+        "title": "Vuelos internos: Barcelona → Roma y Florencia → Barcelona",
+        "detail": "Vuelo directo BCN–FCO (Vueling o ITA) y vuelo Florencia–Barcelona (confirmar que sea directo). Comparar equipaje incluido.",
         "href": "https://www.vueling.com/",
         "linkLabel": "Ver Vueling"
-      },
-      {
-        "when": "Apenas abra la venta",
-        "title": "Última Cena de Leonardo (Santa Maria delle Grazie)",
-        "detail": "Cupos limitados por franja. Elegir la modalidad en español (Civitatis).",
-        "href": "https://www.civitatis.com/es/milan/",
-        "linkLabel": "Ver tours en Civitatis"
       },
       {
         "when": "Apenas abra la venta",
@@ -71,7 +64,7 @@
       },
       {
         "when": "Unos 60 días antes (≈ 20 ene 2027)",
-        "title": "Museos Vaticanos, Sagrada Familia y terrazas del Duomo de Milán",
+        "title": "Museos Vaticanos y Sagrada Familia",
         "detail": "Son los cupos que más se agotan en Semana Santa.",
         "href": "https://www.museivaticani.va/",
         "linkLabel": "Museos Vaticanos"
@@ -2862,18 +2855,18 @@
       "dayIndex": 12,
       "dayLabel": "Día 12",
       "weekday": "viernes",
-      "title": "Tren a Milán y Duomo con terrazas",
-      "city": "Florencia → Milán",
-      "summary": "Frecciarossa de Florencia a Milano Centrale, check-in y visita guiada a la Catedral con terrazas por la tarde.",
+      "title": "Vuelo directo a Barcelona",
+      "city": "Florencia → Barcelona",
+      "summary": "Check-out en Florencia y vuelo directo a Barcelona. Llegada a la casa de la hija de doña Bernarda por la tarde.",
       "mapCenter": {
-        "name": "Estación Milano Centrale",
-        "query": "Stazione Milano Centrale",
-        "lat": 45.4864,
-        "lng": 9.2043
+        "name": "Aeropuerto El Prat (BCN)",
+        "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
+        "lat": 41.2974,
+        "lng": 2.0833
       },
       "hotel": {
-        "name": "Milán: hotel por elegir (3 opciones)",
-        "group": "Milán (Centrale)"
+        "name": "Casa de la hija de doña Bernarda",
+        "group": "Casa de la hija (Barcelona)"
       },
       "events": [
         {
@@ -2881,14 +2874,14 @@
           "imageCredit": null,
           "id": "2027-04-02-00",
           "start": "08:30",
-          "end": "09:15",
+          "end": "09:30",
           "inferred": true,
-          "title": "Check-out y traslado a Santa Maria Novella",
+          "title": "Check-out y traslado al aeropuerto de Florencia",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Check-out del hotel de Florencia y caminata a la estación, unos 6 min.",
+          "description": "Check-out en el hotel de Florencia y traslado al aeropuerto con unas 2 h de margen.",
           "from": {
             "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
             "query": "Santa Maria Novella, Firenze",
@@ -2896,15 +2889,15 @@
             "lng": 11.247
           },
           "to": {
-            "name": "Estación Firenze Santa Maria Novella",
-            "query": "Stazione Firenze Santa Maria Novella",
-            "lat": 43.7762,
-            "lng": 11.2483
+            "name": "Aeropuerto de Florencia Peretola (FLR)",
+            "query": "Aeropuerto Firenze Peretola",
+            "lat": 43.81,
+            "lng": 11.2051
           },
           "travel": {
-            "mode": "walk",
-            "durationMin": 6,
-            "notes": "",
+            "mode": "taxi",
+            "durationMin": 25,
+            "notes": "Taxi al aeropuerto de Peretola, unos 25 min.",
             "inferred": true
           },
           "participants": [
@@ -2936,630 +2929,10 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-04-02-01",
-          "start": "09:30",
-          "end": "11:25",
+          "start": "11:45",
+          "end": "14:00",
           "inferred": true,
-          "title": "Tren Frecciarossa: Firenze SMN → Milano Centrale",
-          "category": "tren",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [
-            {
-              "code": "TREN_SIN_RESERVA",
-              "severity": "high",
-              "message": "Tren Florencia–Milán sin comprar. Comprar con anticipación."
-            }
-          ],
-          "description": "Tren directo a Milano Centrale. Llegar 30 min antes. Comprar los tres juntos para sentarse juntos.",
-          "from": {
-            "name": "Estación Firenze Santa Maria Novella",
-            "query": "Stazione Firenze Santa Maria Novella",
-            "lat": 43.7762,
-            "lng": 11.2483
-          },
-          "to": {
-            "name": "Estación Milano Centrale",
-            "query": "Stazione Milano Centrale",
-            "lat": 45.4864,
-            "lng": 9.2043
-          },
-          "travel": {
-            "mode": "tren",
-            "durationMin": 115,
-            "notes": "Frecciarossa (Trenitalia), unos 1 h 55 min.",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Precio por cotizar.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-02-02",
-          "start": "12:00",
-          "end": "12:45",
-          "inferred": true,
-          "title": "Check-in en hotel de Milán (elegir 1 de 3)",
-          "category": "hotel",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [
-            {
-              "code": "HOTEL_SIN_RESERVA",
-              "severity": "high",
-              "message": "Hotel de Milán sin reservar."
-            }
-          ],
-          "description": "Opción 1: ibis Styles Milano Centro (Via Boscovich 57), triple desde unos 89 € por noche, a 10 min a pie de Centrale. Opción 2: IH Hotels Milano Centrale (Via Antonio da Recanate 4), triple desde unos 120 € por noche, a menos de 5 min a pie. Opción 3: Hotel Central Station (Via Sammartini 15), triple a unos 120 m de la estación; el precio no está publicado con claridad: confirmar antes de reservar.",
-          "from": null,
-          "to": {
-            "name": "Hotel en Milán (cerca de Centrale, por elegir)",
-            "query": "Via Boscovich 57, Milano",
-            "lat": 45.4793,
-            "lng": 9.209
-          },
-          "travel": {
-            "mode": "none",
-            "durationMin": 0,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar antes de viajar. Habitación triple para 3 personas.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": "../img/lugares/duomo_mil.jpg",
-          "imageCredit": "Foto: Jiuguang Wang · CC BY-SA 3.0 · Wikimedia Commons",
-          "id": "2027-04-02-03",
-          "start": "13:00",
-          "end": "14:45",
-          "inferred": true,
-          "title": "Almuerzo libre y metro al Duomo",
-          "category": "libre",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "Almuerzo libre en el camino.",
-          "from": {
-            "name": "Estación Milano Centrale",
-            "query": "Stazione Milano Centrale",
-            "lat": 45.4864,
-            "lng": 9.2043
-          },
-          "to": {
-            "name": "Catedral de Milán (Duomo)",
-            "query": "Duomo di Milano",
-            "lat": 45.4641,
-            "lng": 9.1919
-          },
-          "travel": {
-            "mode": "metro",
-            "durationMin": 10,
-            "notes": "Metro línea 3 hasta Duomo, unos 10 min.",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "na",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": "../img/lugares/duomo_mil.jpg",
-          "imageCredit": "Foto: Jiuguang Wang · CC BY-SA 3.0 · Wikimedia Commons",
-          "id": "2027-04-02-04",
-          "start": "15:00",
-          "end": "16:30",
-          "inferred": true,
-          "title": "Visita guiada en español: Catedral de Milán con terrazas",
-          "category": "visita",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [
-            {
-              "code": "TERRAZAS_ALTA_DEMANDA",
-              "severity": "medium",
-              "message": "Las terrazas suelen agotar cupo: reservar con anticipación."
-            }
-          ],
-          "description": "Guía en persona por la Catedral y las terrazas del tejado, con vista a las agujas. Las terrazas se suben en ascensor. Confirmar en la reserva que la modalidad incluya el ascensor.",
-          "from": null,
-          "to": {
-            "name": "Catedral de Milán (Duomo)",
-            "query": "Duomo di Milano",
-            "lat": 45.4641,
-            "lng": 9.1919
-          },
-          "travel": {
-            "mode": "walk",
-            "durationMin": 0,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar tour en español con terrazas (Civitatis, desde 66 US$ por persona).",
-          "costs": [
-            {
-              "item": "Entrada guiada Catedral con terrazas (US$66 según Civitatis)",
-              "amount": 56.1,
-              "currency": "EUR",
-              "perPerson": true
-            }
-          ],
-          "reservation": "Entrada guiada en español (Civitatis)",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": "../img/lugares/galeria.jpg",
-          "imageCredit": "Foto: Marco Pagani · CC BY 3.0 · Wikimedia Commons",
-          "id": "2027-04-02-05",
-          "start": "17:00",
-          "end": "18:00",
-          "inferred": true,
-          "title": "Galería Vittorio Emanuele II",
-          "category": "libre",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "Paseo por la galería de hierro y cristal y el mosaico del toro. Sin costo.",
-          "from": null,
-          "to": {
-            "name": "Galería Vittorio Emanuele II",
-            "query": "Galleria Vittorio Emanuele II, Milano",
-            "lat": 45.4654,
-            "lng": 9.19
-          },
-          "travel": {
-            "mode": "walk",
-            "durationMin": 5,
-            "notes": "A pie desde el Duomo, unos 5 min.",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "walk_in",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        }
-      ],
-      "foodBudgetEUR": 30,
-      "dayFlags": [],
-      "dayEssentials": {
-        "bring": [
-          "Billetes de tren",
-          "Documento de identidad"
-        ],
-        "avoid": [
-          "Cargar las maletas a pie desde la estación sin necesidad"
-        ]
-      },
-      "perPersonTotalEUR": 86.1,
-      "perPersonTotalCOP": 323908
-    },
-    {
-      "date": "2027-04-03",
-      "dayIndex": 13,
-      "dayLabel": "Día 13",
-      "weekday": "sábado",
-      "title": "Free tour, Última Cena y vuelo a Barcelona",
-      "city": "Milán → Barcelona",
-      "summary": "Free tour de Milán y Última Cena guiada por la mañana y temprano en la tarde. Taxi a Linate y vuelo directo a Barcelona: se duerme en casa de la hija.",
-      "mapCenter": {
-        "name": "Santa Maria delle Grazie (Última Cena)",
-        "query": "Santa Maria delle Grazie, Milano",
-        "lat": 45.466,
-        "lng": 9.1706
-      },
-      "hotel": {
-        "name": "Casa de la hija de doña Bernarda",
-        "group": "Casa de la hija (Barcelona)"
-      },
-      "events": [
-        {
-          "image": "../img/lugares/duomo_mil.jpg",
-          "imageCredit": "Foto: Jiuguang Wang · CC BY-SA 3.0 · Wikimedia Commons",
-          "id": "2027-04-03-00",
-          "start": "09:30",
-          "end": "12:00",
-          "inferred": true,
-          "title": "Free tour de Milán en español (Piazza del Duomo)",
-          "category": "tour",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [
-            {
-              "code": "CASTILLO_SIN_ENTRADA",
-              "severity": "low",
-              "message": "El Castillo Sforzesco solo se ve por fuera en este tour."
-            }
-          ],
-          "description": "Recorrido a pie en español con guía: Duomo, Galería, Teatro alla Scala y el Castillo Sforzesco por fuera. Punto de encuentro en la Piazza del Duomo.",
-          "from": null,
-          "to": {
-            "name": "Catedral de Milán (Duomo)",
-            "query": "Duomo di Milano",
-            "lat": 45.4641,
-            "lng": 9.1919
-          },
-          "travel": {
-            "mode": "walk",
-            "durationMin": 0,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reserva gratuita en Civitatis. Se paga propina al guía.",
-          "costs": [
-            {
-              "item": "Free tour: sin precio fijo (propina al guía)",
-              "amount": 0,
-              "currency": "EUR",
-              "perPerson": true
-            }
-          ],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-03-01",
-          "start": "12:15",
-          "end": "14:15",
-          "inferred": true,
-          "title": "Metro a Santa Maria delle Grazie y almuerzo",
-          "category": "traslado",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "Almuerzo libre cerca de la iglesia antes de la visita.",
-          "from": {
-            "name": "Catedral de Milán (Duomo)",
-            "query": "Duomo di Milano",
-            "lat": 45.4641,
-            "lng": 9.1919
-          },
-          "to": {
-            "name": "Santa Maria delle Grazie (Última Cena)",
-            "query": "Santa Maria delle Grazie, Milano",
-            "lat": 45.466,
-            "lng": 9.1706
-          },
-          "travel": {
-            "mode": "metro",
-            "durationMin": 20,
-            "notes": "Metro línea 1 hasta Cadorna y a pie unos 10 min.",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "na",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": "../img/lugares/cena.jpg",
-          "imageCredit": "Foto: Leonardo da Vinci · Public domain · Wikimedia Commons",
-          "id": "2027-04-03-02",
-          "start": "14:30",
-          "end": "15:45",
-          "inferred": true,
-          "title": "Visita guiada en español: Última Cena de Leonardo da Vinci",
-          "category": "visita",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [
-            {
-              "code": "ULTIMA_CENA_CUPO",
-              "severity": "high",
-              "message": "Cupos limitados por franja horaria. Reservar en cuanto abra la venta."
-            }
-          ],
-          "description": "Guía en español con horario asignado. El mural está en el refectorio del convento y la entrada se hace por franjas: llegar 15 min antes con documento de identidad.",
-          "from": null,
-          "to": {
-            "name": "Santa Maria delle Grazie (Última Cena)",
-            "query": "Santa Maria delle Grazie, Milano",
-            "lat": 45.466,
-            "lng": 9.1706
-          },
-          "travel": {
-            "mode": "walk",
-            "durationMin": 0,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar la modalidad en español (Civitatis, desde 69 US$). Existe también en inglés: elegir español.",
-          "costs": [
-            {
-              "item": "Entrada guiada Última Cena (US$69 según Civitatis)",
-              "amount": 58.65,
-              "currency": "EUR",
-              "perPerson": true
-            }
-          ],
-          "reservation": "Modalidad en español (Civitatis)",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-03-03",
-          "start": "15:50",
-          "end": "16:30",
-          "inferred": true,
-          "title": "Taxi al hotel: recoger maletas y check-out",
-          "category": "traslado",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "Recoger el equipaje y hacer check-out en el hotel de Milán.",
-          "from": {
-            "name": "Santa Maria delle Grazie (Última Cena)",
-            "query": "Santa Maria delle Grazie, Milano",
-            "lat": 45.466,
-            "lng": 9.1706
-          },
-          "to": {
-            "name": "Hotel en Milán (cerca de Centrale, por elegir)",
-            "query": "Via Boscovich 57, Milano",
-            "lat": 45.4793,
-            "lng": 9.209
-          },
-          "travel": {
-            "mode": "taxi",
-            "durationMin": 25,
-            "notes": "Taxi desde Santa Maria delle Grazie al hotel cerca de Centrale, unos 25 min.",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "na",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-03-04",
-          "start": "16:30",
-          "end": "17:15",
-          "inferred": true,
-          "title": "Taxi a Linate",
-          "category": "traslado",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "Llegar a Linate con casi 2 h de margen antes del vuelo.",
-          "from": {
-            "name": "Hotel en Milán (cerca de Centrale, por elegir)",
-            "query": "Via Boscovich 57, Milano",
-            "lat": 45.4793,
-            "lng": 9.209
-          },
-          "to": {
-            "name": "Aeropuerto Linate (LIN)",
-            "query": "Aeropuerto Milano Linate",
-            "lat": 45.4454,
-            "lng": 9.2767
-          },
-          "travel": {
-            "mode": "taxi",
-            "durationMin": 30,
-            "notes": "Taxi hasta Linate, unos 30 min. El bus Linate Express sale de Centrale.",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "na",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-03-05",
-          "start": "19:00",
-          "end": "21:15",
-          "inferred": true,
-          "title": "Vuelo directo: Milán Linate → Barcelona",
+          "title": "Vuelo directo: Florencia → Barcelona",
           "category": "vuelo",
           "track": "all",
           "endOfDay": false,
@@ -3567,15 +2940,15 @@
             {
               "code": "VUELO_SIN_COMPRAR",
               "severity": "high",
-              "message": "Vuelo Milán–Barcelona sin comprar; el horario es estimado."
+              "message": "Vuelo Florencia–Barcelona sin comprar; el horario es estimado y la ruta directa por confirmar."
             }
           ],
-          "description": "Confirmar aerolínea y horario antes de comprar: el horario de este vuelo es estimado. Los tres deben viajar en el mismo vuelo.",
+          "description": "Confirmar que exista vuelo directo en esa fecha; si no lo hay, buscar conexión. Confirmar aerolínea y horario antes de comprar: el horario es estimado. Los tres deben viajar en el mismo vuelo.",
           "from": {
-            "name": "Aeropuerto Linate (LIN)",
-            "query": "Aeropuerto Milano Linate",
-            "lat": 45.4454,
-            "lng": 9.2767
+            "name": "Aeropuerto de Florencia Peretola (FLR)",
+            "query": "Aeropuerto Firenze Peretola",
+            "lat": 43.81,
+            "lng": 11.2051
           },
           "to": {
             "name": "Aeropuerto El Prat (BCN)",
@@ -3586,7 +2959,7 @@
           "travel": {
             "mode": "flight",
             "durationMin": 135,
-            "notes": "Vuelo directo de unas 2 h 15 min. Horario y aerolínea por confirmar.",
+            "notes": "Vuelo de unas 2 h 15 min. Horario y aerolínea por confirmar.",
             "inferred": true
           },
           "participants": [
@@ -3607,7 +2980,7 @@
             }
           ],
           "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Vuelo directo Linate–Barcelona para los tres.",
+          "bookingDetail": "Por comprar. Vuelo directo Florencia–Barcelona para los tres.",
           "costs": [],
           "reservation": "",
           "bring": [],
@@ -3617,9 +2990,9 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-04-03-06",
-          "start": "21:30",
-          "end": "22:15",
+          "id": "2027-04-02-02",
+          "start": "15:00",
+          "end": "15:45",
           "inferred": true,
           "title": "Llegada a Barcelona y traslado a casa de la hija",
           "category": "traslado",
@@ -3678,22 +3051,103 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         }
       ],
-      "foodBudgetEUR": 30,
+      "foodBudgetEUR": 20,
       "dayFlags": [],
       "dayEssentials": {
         "bring": [
-          "Documento de identidad (Última Cena)",
           "Pasaportes",
-          "E-tickets del vuelo a Barcelona",
-          "Agua",
-          "Calzado cómodo"
+          "E-tickets del vuelo a Barcelona"
         ],
         "avoid": [
-          "Llevar mochilas grandes a la Última Cena"
+          "Llegar al aeropuerto sobre la hora del vuelo"
         ]
       },
-      "perPersonTotalEUR": 88.65,
-      "perPersonTotalCOP": 333501
+      "perPersonTotalEUR": 20,
+      "perPersonTotalCOP": 75240
+    },
+    {
+      "date": "2027-04-03",
+      "dayIndex": 13,
+      "dayLabel": "Día 13",
+      "weekday": "sábado",
+      "title": "Día libre en casa",
+      "city": "Barcelona",
+      "summary": "Día de descanso después del vuelo, sin programa, para que doña Bernarda y la familia se recuperen del viaje.",
+      "mapCenter": {
+        "name": "Casa de la hija de doña Bernarda",
+        "query": "Barcelona centro (dirección por confirmar)",
+        "lat": 41.3874,
+        "lng": 2.1686
+      },
+      "hotel": {
+        "name": "Casa de la hija de doña Bernarda",
+        "group": "Casa de la hija (Barcelona)"
+      },
+      "events": [
+        {
+          "image": null,
+          "imageCredit": null,
+          "id": "2027-04-03-00",
+          "start": "09:00",
+          "end": "20:00",
+          "inferred": true,
+          "title": "Día libre en casa",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Día sin actividades programadas. Ideas sin reserva: paseo por la Barceloneta, mercado de La Boqueria o un paseo por el puerto.",
+          "from": null,
+          "to": {
+            "name": "Casa de la hija de doña Bernarda",
+            "query": "Barcelona centro (dirección por confirmar)",
+            "lat": 41.3874,
+            "lng": 2.1686
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        }
+      ],
+      "foodBudgetEUR": 25,
+      "dayFlags": [],
+      "dayEssentials": {
+        "bring": [
+          "Lo que necesiten para el día"
+        ],
+        "avoid": [
+          "Reservar actividades para hoy: el día es libre"
+        ]
+      },
+      "perPersonTotalEUR": 25,
+      "perPersonTotalCOP": 94050
     },
     {
       "date": "2027-04-04",

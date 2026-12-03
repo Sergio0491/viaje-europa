@@ -186,7 +186,7 @@ async function main() {
 
   const ledeEl = document.getElementById("lede");
   if (ledeEl) {
-    ledeEl.textContent = `${formatDateEs(meta.startDate)} — ${formatDateEs(meta.endDate)} · Roma, Florencia, Milán y Barcelona`;
+    ledeEl.textContent = `${formatDateEs(meta.startDate)} — ${formatDateEs(meta.endDate)} · Roma, Florencia y Barcelona`;
   }
 
   const countdown = document.getElementById("trip-countdown");

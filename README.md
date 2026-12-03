@@ -54,7 +54,7 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 ## Pendientes antes de viajar
 
 - Dirección exacta de la casa de la hija de doña Bernarda en Barcelona.
-- Comprar vuelo Barcelona → Roma (23 mar), tren Roma → Florencia (30 mar), tren Florencia → Milán (2 abr) y vuelo Milán → Barcelona (3 abr).
-- Elegir hotel en Roma, Florencia y Milán (las tres opciones de cada ciudad están en su check-in).
+- Comprar vuelo Barcelona → Roma (23 mar), tren Roma → Florencia (30 mar) y vuelo directo Florencia → Barcelona (2 abr).
+- Elegir hotel en Roma y Florencia (las tres opciones de cada ciudad están en su check-in).
 - Confirmar horarios de Semana Santa 2027 cuando el Vaticano los publique.
 - Verificar ETIAS/EES y el seguro de viaje con cobertura Schengen.

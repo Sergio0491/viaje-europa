@@ -77,30 +77,6 @@
     "licencia": "CC BY 4.0",
     "fuente": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo%2C_Firenze%2C_Italy_-_April_6%2C_2015_02.jpg"
   },
-  "DUOMO_MIL": {
-    "archivo": "img/lugares/duomo_mil.jpg",
-    "autor": "Jiuguang Wang",
-    "licencia": "CC BY-SA 3.0",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg"
-  },
-  "GALERIA": {
-    "archivo": "img/lugares/galeria.jpg",
-    "autor": "Marco Pagani",
-    "licencia": "CC BY 3.0",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Galleria_Milano_%28179532365%29.jpeg"
-  },
-  "CENA": {
-    "archivo": "img/lugares/cena.jpg",
-    "autor": "Leonardo da Vinci",
-    "licencia": "Public domain",
-    "fuente": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
-  },
-  "SFORZA": {
-    "archivo": "img/lugares/sforza.jpg",
-    "autor": "Jakub Hałun",
-    "licencia": "CC BY-SA 4.0",
-    "fuente": "https://commons.wikimedia.org/wiki/File:20110725_Castello_Sforzesco_Milan_5557.jpg"
-  },
   "CAMP_NOU": {
     "archivo": "img/lugares/camp_nou.jpg",
     "autor": "Oh-Barcelona.com from Barcelona, Spain",
