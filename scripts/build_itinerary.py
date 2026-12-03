@@ -827,9 +827,9 @@ day(
             desc="Tarde libre para almorzar y descansar en el hotel.",
         ),
         E(
-            "18:30",
-            "19:30",
-            "Atardecer en Piazzale Michelangelo",
+            "19:00",
+            "20:30",
+            "Proyecto Gardenia",
             "libre",
             "walk_in",
             frm=P("HOTEL_FLO"),
@@ -1553,8 +1553,33 @@ def _mins(hhmm):
     return int(h) * 60 + int(m)
 
 
+def _cargar_creditos():
+    ruta = ROOT / "img" / "lugares" / "creditos.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+
+
+CREDITOS = _cargar_creditos()
+# Solo las actividades en un lugar emblemático llevan foto; traslados y logística no.
+SIN_FOTO = {"traslado", "vuelo", "tren", "hotel"}
+
+
+def imagen_del_lugar(category, destino):
+    """Devuelve (ruta relativa desde dias/, crédito) o (None, None)."""
+    if category in SIN_FOTO or not destino:
+        return None, None
+    clave = next((k for k in PLACES if P(k) == destino), None)
+    info = CREDITOS.get(clave) if clave else None
+    if not info:
+        return None, None
+    credito = f"Foto: {info['autor']} · {info['licencia']} · Wikimedia Commons"
+    return "../" + info["archivo"], credito
+
+
 def build_event(date, idx, e):
+    imagen, credito = imagen_del_lugar(e["category"], e["to"])
     return {
+        "image": imagen,
+        "imageCredit": credito,
         "id": f"{date}-{idx:02d}",
         "start": e["start"],
         "end": e["end"],

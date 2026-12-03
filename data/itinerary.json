@@ -107,6 +107,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-21-00",
           "start": "12:40",
           "end": "13:35",
@@ -173,6 +175,8 @@
           "source": "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-21-01",
           "start": "16:05",
           "end": "08:15 (+1)",
@@ -276,6 +280,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-22-00",
           "start": "08:30",
           "end": "10:30",
@@ -343,6 +349,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-22-01",
           "start": "10:30",
           "end": "14:00",
@@ -392,6 +400,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/gotico.jpg",
+          "imageCredit": "Foto: Llull · CC BY-SA 2.0 · Wikimedia Commons",
           "id": "2027-03-22-02",
           "start": "17:00",
           "end": "19:30",
@@ -475,6 +485,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-23-00",
           "start": "11:00",
           "end": "11:45",
@@ -529,6 +541,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-23-01",
           "start": "14:00",
           "end": "16:10",
@@ -589,6 +603,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-23-02",
           "start": "17:30",
           "end": "19:00",
@@ -643,6 +659,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-23-03",
           "start": "19:00",
           "end": "20:00",
@@ -732,6 +750,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-24-00",
           "start": "08:45",
           "end": "09:30",
@@ -786,6 +806,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_pedro.jpg",
+          "imageCredit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-24-01",
           "start": "10:00",
           "end": "11:30",
@@ -841,6 +863,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/plaza_espana.jpg",
+          "imageCredit": "Foto: Arnaud 25 · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-24-02",
           "start": "15:00",
           "end": "17:30",
@@ -932,6 +956,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-25-00",
           "start": "08:45",
           "end": "09:30",
@@ -986,6 +1012,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_pedro_basi.jpg",
+          "imageCredit": "Foto: Alvesgaspar · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-25-01",
           "start": "09:30",
           "end": "11:30",
@@ -1035,6 +1063,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/trevi.jpg",
+          "imageCredit": "Foto: NikonZ7II · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-25-02",
           "start": "15:30",
           "end": "17:30",
@@ -1118,6 +1148,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-26-00",
           "start": "15:30",
           "end": "16:45",
@@ -1172,6 +1204,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_pedro_basi.jpg",
+          "imageCredit": "Foto: Alvesgaspar · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-26-01",
           "start": "17:00",
           "end": "18:30",
@@ -1221,6 +1255,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-26-02",
           "start": "18:45",
           "end": "20:45",
@@ -1275,6 +1311,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/coliseo.jpg",
+          "imageCredit": "Foto: FeaturedPics · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-26-03",
           "start": "21:15",
           "end": "22:30",
@@ -1366,6 +1404,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-27-00",
           "start": "08:30",
           "end": "09:00",
@@ -1420,6 +1460,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/museos_vat.jpg",
+          "imageCredit": "Foto: The original uploader was Snowdog at Italian Wikipedia. · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-27-01",
           "start": "09:00",
           "end": "12:00",
@@ -1476,6 +1518,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-27-02",
           "start": "12:30",
           "end": "14:00",
@@ -1520,6 +1564,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_pedro_basi.jpg",
+          "imageCredit": "Foto: Alvesgaspar · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-27-03",
           "start": "21:00",
           "end": "23:30",
@@ -1609,6 +1655,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-28-00",
           "start": "08:45",
           "end": "09:30",
@@ -1663,6 +1711,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_pedro.jpg",
+          "imageCredit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-28-01",
           "start": "10:00",
           "end": "11:30",
@@ -1718,6 +1768,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_pedro.jpg",
+          "imageCredit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-28-02",
           "start": "12:00",
           "end": "13:00",
@@ -1767,6 +1819,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-28-03",
           "start": "13:30",
           "end": "15:00",
@@ -1851,6 +1905,8 @@
       },
       "events": [
         {
+          "image": "../img/lugares/san_pedro.jpg",
+          "imageCredit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-29-00",
           "start": "12:00",
           "end": "12:45",
@@ -1900,6 +1956,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-29-01",
           "start": "13:00",
           "end": "14:15",
@@ -1954,6 +2012,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/coliseo.jpg",
+          "imageCredit": "Foto: FeaturedPics · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-29-02",
           "start": "14:30",
           "end": "17:00",
@@ -2049,6 +2109,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-30-00",
           "start": "09:00",
           "end": "10:00",
@@ -2103,6 +2165,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-30-01",
           "start": "10:30",
           "end": "12:00",
@@ -2163,6 +2227,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-30-02",
           "start": "12:30",
           "end": "13:00",
@@ -2218,6 +2284,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/san_lorenzo.jpg",
+          "imageCredit": "Foto: Zairon · CC BY 4.0 · Wikimedia Commons",
           "id": "2027-03-30-03",
           "start": "16:00",
           "end": "18:15",
@@ -2308,6 +2376,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-31-00",
           "start": "08:30",
           "end": "09:00",
@@ -2362,6 +2432,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/uffizi.jpg",
+          "imageCredit": "Foto: Arek N. · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-31-01",
           "start": "09:00",
           "end": "11:00",
@@ -2418,6 +2490,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/ponte.jpg",
+          "imageCredit": "Foto: Ingo Mehling · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-03-31-02",
           "start": "12:00",
           "end": "13:00",
@@ -2467,6 +2541,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-31-03",
           "start": "13:00",
           "end": "16:30",
@@ -2511,11 +2587,13 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/piazzale.jpg",
+          "imageCredit": "Foto: Giorgio Galeotti · CC BY 4.0 · Wikimedia Commons",
           "id": "2027-03-31-04",
-          "start": "18:30",
-          "end": "19:30",
+          "start": "19:00",
+          "end": "20:30",
           "inferred": true,
-          "title": "Atardecer en Piazzale Michelangelo",
+          "title": "Proyecto Gardenia",
           "category": "libre",
           "track": "all",
           "endOfDay": false,
@@ -2599,6 +2677,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-01-00",
           "start": "08:45",
           "end": "09:00",
@@ -2653,6 +2733,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/duomo_flo.jpg",
+          "imageCredit": "Foto: Gary Campbell-Hall · CC BY 2.0 · Wikimedia Commons",
           "id": "2027-04-01-01",
           "start": "09:00",
           "end": "11:30",
@@ -2715,6 +2797,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-01-02",
           "start": "12:00",
           "end": "15:00",
@@ -2793,6 +2877,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-02-00",
           "start": "08:30",
           "end": "09:15",
@@ -2847,6 +2933,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-02-01",
           "start": "09:30",
           "end": "11:25",
@@ -2907,6 +2995,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-02-02",
           "start": "12:00",
           "end": "12:45",
@@ -2962,6 +3052,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/duomo_mil.jpg",
+          "imageCredit": "Foto: Jiuguang Wang · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-04-02-03",
           "start": "13:00",
           "end": "14:45",
@@ -3016,6 +3108,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/duomo_mil.jpg",
+          "imageCredit": "Foto: Jiuguang Wang · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-04-02-04",
           "start": "15:00",
           "end": "16:30",
@@ -3078,6 +3172,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/galeria.jpg",
+          "imageCredit": "Foto: Marco Pagani · CC BY 3.0 · Wikimedia Commons",
           "id": "2027-04-02-05",
           "start": "17:00",
           "end": "18:00",
@@ -3161,6 +3257,8 @@
       },
       "events": [
         {
+          "image": "../img/lugares/duomo_mil.jpg",
+          "imageCredit": "Foto: Jiuguang Wang · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-04-03-00",
           "start": "09:30",
           "end": "12:00",
@@ -3223,6 +3321,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-03-01",
           "start": "12:15",
           "end": "14:15",
@@ -3277,6 +3377,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/cena.jpg",
+          "imageCredit": "Foto: Leonardo da Vinci · Public domain · Wikimedia Commons",
           "id": "2027-04-03-02",
           "start": "14:30",
           "end": "15:45",
@@ -3339,6 +3441,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-03-03",
           "start": "15:50",
           "end": "16:30",
@@ -3393,6 +3497,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-03-04",
           "start": "16:30",
           "end": "17:15",
@@ -3447,6 +3553,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-03-05",
           "start": "19:00",
           "end": "21:15",
@@ -3507,6 +3615,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-03-06",
           "start": "21:30",
           "end": "22:15",
@@ -3605,6 +3715,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-04-00",
           "start": "10:00",
           "end": "19:00",
@@ -3654,6 +3766,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-04-01",
           "start": "19:15",
           "end": "20:00",
@@ -3708,6 +3822,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/camp_nou.jpg",
+          "imageCredit": "Foto: Oh-Barcelona.com from Barcelona, Spain · CC BY 2.0 · Wikimedia Commons",
           "id": "2027-04-04-02",
           "start": "21:00",
           "end": "23:00",
@@ -3768,6 +3884,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-04-03",
           "start": "23:00",
           "end": "23:45",
@@ -3858,6 +3976,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-05-00",
           "start": "09:15",
           "end": "10:00",
@@ -3912,6 +4032,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/sagrada.jpg",
+          "imageCredit": "Foto: Canaan · CC BY-SA 4.0 · Wikimedia Commons",
           "id": "2027-04-05-01",
           "start": "10:00",
           "end": "11:45",
@@ -3974,6 +4096,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-05-02",
           "start": "12:30",
           "end": "14:30",
@@ -4018,6 +4142,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-05-03",
           "start": "16:00",
           "end": "19:00",
@@ -4102,6 +4228,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-06-00",
           "start": "09:30",
           "end": "10:00",
@@ -4156,6 +4284,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/parc_guell.jpg",
+          "imageCredit": "Foto: essetefano · CC BY 3.0 · Wikimedia Commons",
           "id": "2027-04-06-01",
           "start": "10:00",
           "end": "11:30",
@@ -4215,6 +4345,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-06-02",
           "start": "12:00",
           "end": "16:30",
@@ -4259,6 +4391,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/gotico.jpg",
+          "imageCredit": "Foto: Llull · CC BY-SA 2.0 · Wikimedia Commons",
           "id": "2027-04-06-03",
           "start": "17:00",
           "end": "19:00",
@@ -4350,6 +4484,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-07-00",
           "start": "08:00",
           "end": "08:45",
@@ -4404,6 +4540,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/montserrat.jpg",
+          "imageCredit": "Foto: Josep Renalias · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-04-07-01",
           "start": "09:00",
           "end": "17:00",
@@ -4506,6 +4644,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-08-00",
           "start": "09:30",
           "end": "10:00",
@@ -4560,6 +4700,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/batllo.jpg",
+          "imageCredit": "Foto: ChristianSchd · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-04-08-01",
           "start": "10:00",
           "end": "11:30",
@@ -4615,6 +4757,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": "../img/lugares/montjuic.jpg",
+          "imageCredit": "Foto: :Puigalder · Public domain · Wikimedia Commons",
           "id": "2027-04-08-02",
           "start": "16:00",
           "end": "18:30",
@@ -4703,6 +4847,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-09-00",
           "start": "09:00",
           "end": "20:00",
@@ -4785,6 +4931,8 @@
       },
       "events": [
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-10-00",
           "start": "10:30",
           "end": "11:30",
@@ -4846,6 +4994,8 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-10-01",
           "start": "13:50",
           "end": "17:45",
@@ -4900,6 +5050,8 @@
           "source": "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
         },
         {
+          "image": null,
+          "imageCredit": null,
           "id": "2027-04-10-02",
           "start": "20:15",
           "end": "21:15",

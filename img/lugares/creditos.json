@@ -1,0 +1,152 @@
+{
+  "SAN_PEDRO": {
+    "archivo": "img/lugares/san_pedro.jpg",
+    "autor": "Diliff",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square%2C_Vatican_City_-_April_2007.jpg"
+  },
+  "SAN_PEDRO_BASI": {
+    "archivo": "img/lugares/san_pedro_basi.jpg",
+    "autor": "Alvesgaspar",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+  },
+  "MUSEOS_VAT": {
+    "archivo": "img/lugares/museos_vat.jpg",
+    "autor": "The original uploader was Snowdog at Italian Wikipedia.",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Sistina-interno.jpg"
+  },
+  "COLISEO": {
+    "archivo": "img/lugares/coliseo.jpg",
+    "autor": "FeaturedPics",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+  },
+  "TREVI": {
+    "archivo": "img/lugares/trevi.jpg",
+    "autor": "NikonZ7II",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg"
+  },
+  "PANTEON": {
+    "archivo": "img/lugares/panteon.jpg",
+    "autor": "NikonZ7II",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Pantheon_%28Rome%29_-_Right_side_and_front.jpg"
+  },
+  "NAVONA": {
+    "archivo": "img/lugares/navona.jpg",
+    "autor": "NikonZ7II",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_%28Rome%29_at_night.jpg"
+  },
+  "PLAZA_ESPANA": {
+    "archivo": "img/lugares/plaza_espana.jpg",
+    "autor": "Arnaud 25",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_%28Rome%29_0004.jpg"
+  },
+  "UFFIZI": {
+    "archivo": "img/lugares/uffizi.jpg",
+    "autor": "Arek N.",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy_-_panoramio_%28125%29.jpg"
+  },
+  "DUOMO_FLO": {
+    "archivo": "img/lugares/duomo_flo.jpg",
+    "autor": "Gary Campbell-Hall",
+    "licencia": "CC BY 2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
+  },
+  "PONTE": {
+    "archivo": "img/lugares/ponte.jpg",
+    "autor": "Ingo Mehling",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg"
+  },
+  "SIGNORIA": {
+    "archivo": "img/lugares/signoria.jpg",
+    "autor": "Zolli",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Piazza_Signoria_-_Firenze.jpg"
+  },
+  "PIAZZALE": {
+    "archivo": "img/lugares/piazzale.jpg",
+    "autor": "Giorgio Galeotti",
+    "licencia": "CC BY 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo%2C_Firenze%2C_Italy_-_April_6%2C_2015_02.jpg"
+  },
+  "DUOMO_MIL": {
+    "archivo": "img/lugares/duomo_mil.jpg",
+    "autor": "Jiuguang Wang",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg"
+  },
+  "GALERIA": {
+    "archivo": "img/lugares/galeria.jpg",
+    "autor": "Marco Pagani",
+    "licencia": "CC BY 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Galleria_Milano_%28179532365%29.jpeg"
+  },
+  "CENA": {
+    "archivo": "img/lugares/cena.jpg",
+    "autor": "Leonardo da Vinci",
+    "licencia": "Public domain",
+    "fuente": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+  },
+  "SFORZA": {
+    "archivo": "img/lugares/sforza.jpg",
+    "autor": "Jakub Hałun",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:20110725_Castello_Sforzesco_Milan_5557.jpg"
+  },
+  "CAMP_NOU": {
+    "archivo": "img/lugares/camp_nou.jpg",
+    "autor": "Oh-Barcelona.com from Barcelona, Spain",
+    "licencia": "CC BY 2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg"
+  },
+  "SAGRADA": {
+    "archivo": "img/lugares/sagrada.jpg",
+    "autor": "Canaan",
+    "licencia": "CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg"
+  },
+  "PARC_GUELL": {
+    "archivo": "img/lugares/parc_guell.jpg",
+    "autor": "essetefano",
+    "licencia": "CC BY 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg"
+  },
+  "GOTICO": {
+    "archivo": "img/lugares/gotico.jpg",
+    "autor": "Llull",
+    "licencia": "CC BY-SA 2.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Carrer_del_Bisbe.jpg"
+  },
+  "BATLLO": {
+    "archivo": "img/lugares/batllo.jpg",
+    "autor": "ChristianSchd",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg"
+  },
+  "MONTJUIC": {
+    "archivo": "img/lugares/montjuic.jpg",
+    "autor": ":Puigalder",
+    "licencia": "Public domain",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Castell_de_Montjuic_-_Fossat_entrada_-_Barcelona_%28Catalonia%29.jpg"
+  },
+  "MONTSERRAT": {
+    "archivo": "img/lugares/montserrat.jpg",
+    "autor": "Josep Renalias",
+    "licencia": "CC BY-SA 3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Montserrat_des_de_Manresa.JPG"
+  },
+  "SAN_LORENZO": {
+    "archivo": "img/lugares/san_lorenzo.jpg",
+    "autor": "Zairon",
+    "licencia": "CC BY 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Firenze_Basilica_di_San_Lorenzo_Esterno_Lato_Nord_1.jpg"
+  }
+}
