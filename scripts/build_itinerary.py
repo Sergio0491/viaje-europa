@@ -728,17 +728,18 @@ day(
         ),
         E(
             "14:30",
-            "16:05",
+            "16:00",
             "Tren Frecciarossa 9424: Roma Termini → Firenze Santa Maria Novella",
             "tren",
             "ready",
             frm=P("TERMINI"),
             to=P("SMN"),
             mode="tren",
-            dur=95,
-            notes="Frecciarossa 9424 (Trenitalia). Salida a las 14:30; llegada estimada.",
-            detail="Comprado. Falta anotar el precio y la hora de llegada.",
-            desc="La salida a las 14:30 está confirmada. La llegada a las 16:05 es un cálculo con la duración habitual, de cerca de 1 h 35 min: revisar el billete. También revisar ahí el coche y los asientos.",
+            dur=90,
+            notes="Frecciarossa 9424 (Trenitalia). Dura aproximadamente 1 h 30 min.",
+            detail="Comprado. Total aproximado para los tres: 450.000 COP.",
+            desc="La salida a las 14:30 está confirmada. La llegada hacia las 16:00 es aproximada: revisar el billete. También revisar ahí el coche y los asientos.",
+            costs=[C("Tren Frecciarossa 9424 (parte por persona de unos 450.000 COP, aprox.)", 150000, "COP")],
             flags=[F("LLEGADA_POR_CONFIRMAR", "low", "Hora de llegada a Florencia estimada: confirmarla en el billete.")],
             source="Tren y hora de salida indicados por la familia (27 dic 2026)",
         ),
@@ -1623,7 +1624,7 @@ DAY_TEMPLATE = """<!DOCTYPE html>
 
       <footer class="site-footer">
         Abrí cada evento (tocá la fila ▾) para ver mapa, ruta, costos y qué llevar.
-        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca, Ryanair, Vueling y hoteles) solo aparece en el total en COP.
+        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca, Ryanair, Vueling, tren y hoteles) solo aparece en el total en COP.
       </footer>
     </main>
     <script

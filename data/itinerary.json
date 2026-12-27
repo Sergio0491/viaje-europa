@@ -2228,7 +2228,7 @@
           "imageCredit": null,
           "id": "2027-03-29-05",
           "start": "14:30",
-          "end": "16:05",
+          "end": "16:00",
           "inferred": true,
           "title": "Tren Frecciarossa 9424: Roma Termini → Firenze Santa Maria Novella",
           "category": "tren",
@@ -2241,7 +2241,7 @@
               "message": "Hora de llegada a Florencia estimada: confirmarla en el billete."
             }
           ],
-          "description": "La salida a las 14:30 está confirmada. La llegada a las 16:05 es un cálculo con la duración habitual, de cerca de 1 h 35 min: revisar el billete. También revisar ahí el coche y los asientos.",
+          "description": "La salida a las 14:30 está confirmada. La llegada hacia las 16:00 es aproximada: revisar el billete. También revisar ahí el coche y los asientos.",
           "from": {
             "name": "Estación Roma Termini",
             "query": "Stazione Roma Termini",
@@ -2256,8 +2256,8 @@
           },
           "travel": {
             "mode": "tren",
-            "durationMin": 95,
-            "notes": "Frecciarossa 9424 (Trenitalia). Salida a las 14:30; llegada estimada.",
+            "durationMin": 90,
+            "notes": "Frecciarossa 9424 (Trenitalia). Dura aproximadamente 1 h 30 min.",
             "inferred": true
           },
           "participants": [
@@ -2278,8 +2278,15 @@
             }
           ],
           "bookingStatus": "ready",
-          "bookingDetail": "Comprado. Falta anotar el precio y la hora de llegada.",
-          "costs": [],
+          "bookingDetail": "Comprado. Total aproximado para los tres: 450.000 COP.",
+          "costs": [
+            {
+              "item": "Tren Frecciarossa 9424 (parte por persona de unos 450.000 COP, aprox.)",
+              "amount": 150000,
+              "currency": "COP",
+              "perPerson": true
+            }
+          ],
           "reservation": "",
           "bring": [],
           "dontBring": [],
@@ -2424,7 +2431,7 @@
         ]
       },
       "perPersonTotalEUR": 30,
-      "perPersonTotalCOP": 591416
+      "perPersonTotalCOP": 741416
     },
     {
       "date": "2027-03-30",

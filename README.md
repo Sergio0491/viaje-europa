@@ -56,7 +56,7 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 
 - Dirección exacta de la casa de la hija de doña Bernarda en Barcelona.
 - Confirmar el equipaje incluido en los vuelos Barcelona → Roma (Ryanair FR6341, 25 mar, 18:35–20:30) y Florencia → Barcelona (Vueling VY6079, 1 abr, 17:50–19:45).
-- Anotar precio y hora de llegada del tren Roma → Florencia (Frecciarossa 9424, 29 mar, 14:30).
+- Confirmar en el billete precio exacto (aprox. 450.000 COP) y hora de llegada (aprox. 16:00) del tren Roma → Florencia (Frecciarossa 9424, 29 mar, 14:30).
 - Confirmar con los hoteles (Viale Giulio Cesare Guest House y Hotel Canada) horarios, maletas y ascensor.
 - Pedir los boletos gratuitos de la Pasión del Señor y la Vigilia Pascual, y revisar si la Misa de Pascua pide boleto en 2027.
 - Confirmar horarios de Semana Santa 2027 cuando el Vaticano los publique.
