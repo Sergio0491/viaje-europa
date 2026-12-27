@@ -398,16 +398,19 @@ day(
         E(
             "21:05",
             "22:20",
-            "Traslado al hotel en Roma",
+            "Traslado privado al hotel en Roma (Booking)",
             "traslado",
-            "na",
+            "ready",
             frm=P("FCO"),
             to=P("HOTEL_ROMA"),
             mode="taxi",
             dur=50,
-            notes="Taxi oficial o Leonardo Express a Termini y metro línea A hasta Ottaviano. La tarifa fija (55 € por carro) es para dentro de las Murallas Aurelianas: preguntar antes de subir cuánto cobran hasta Prati.",
-            detail="Sin reserva.",
-            desc="El hotel está en Viale Giulio Cesare 183, piso 4, a unos 5 min a pie del metro Ottaviano.",
+            notes="Traslado comprado por Booking, unos 50 min de camino.",
+            detail="Comprado por Booking. Total para los tres: 280.000 COP.",
+            desc="Buscar al conductor en el punto de encuentro que indique la confirmación. El hotel está en Viale Giulio Cesare 183, piso 4. Tener a la mano el teléfono del conductor por si el vuelo se atrasa.",
+            costs=[C("Traslado Fiumicino → hotel (parte por persona de 280.000 COP)", 93333, "COP")],
+            flags=[F("TRASLADO_CONFIRMAR", "medium", "Revisar en la confirmación que tenga el vuelo FR6341 (llega a las 20:30), Fiumicino, la dirección del hotel, 3 personas con maletas y cuánto espera el conductor si hay atraso.")],
+            source="Compra indicada por la familia (27 dic 2026)",
         ),
         E(
             "22:20",
@@ -1624,7 +1627,7 @@ DAY_TEMPLATE = """<!DOCTYPE html>
 
       <footer class="site-footer">
         Abrí cada evento (tocá la fila ▾) para ver mapa, ruta, costos y qué llevar.
-        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca, Ryanair, Vueling, tren y hoteles) solo aparece en el total en COP.
+        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca, Ryanair, Vueling, tren, traslado en Roma y hoteles) solo aparece en el total en COP.
       </footer>
     </main>
     <script

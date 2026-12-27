@@ -39,7 +39,7 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 
 | Estado | Significado |
 |---|---|
-| `ready` | Confirmado (vuelos Avianca, Ryanair FR6341 y Vueling VY6079, tren Frecciarossa 9424, y hoteles de Roma y Florencia) |
+| `ready` | Confirmado (vuelos Avianca, Ryanair FR6341 y Vueling VY6079, tren Frecciarossa 9424, traslado Fiumicino–hotel, y hoteles de Roma y Florencia) |
 | `needs_reservation` | Hay que reservar (visitas guiadas) o pedir boleto gratuito (celebraciones del Papa en la basílica) |
 | `needs_ticket` | Falta comprar entrada (Casa Batlló, solo con audioguía) |
 | `walk_in` | Entrada libre o sin reserva (Misa de Pascua, Urbi et Orbi, Regina Caeli, Vía Crucis) |
