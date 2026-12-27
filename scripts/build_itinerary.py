@@ -7,7 +7,7 @@ Correr desde cualquier carpeta:
     python3 scripts/build_itinerary.py
 
 Fuentes principales:
-- E-tickets Avianca, reserva AMDZQR (horarios y asientos exactos).
+- E-tickets Avianca (horarios y asientos exactos).
 - Plan del viaje Europa 2027 (ruta, hospedaje, visitas guiadas, validación Civitatis 2 dic 2026).
 - Calendario de Semana Santa de vatican.va (2026) y calendario de la Prefectura de la Casa
   Pontificia (audiencias 24 y 31 mar 2027). Los horarios de 2027 aún no están publicados.
@@ -25,7 +25,7 @@ EUR_TO_COP = 3762  # 1 EUR, 2 dic 2026 (Xe, Bloomberg Línea)
 USD_TO_EUR = 0.85  # aproximado: 3.185 COP/USD (tiquete Avianca) / 3.762 COP/EUR
 
 SOURCE = "Plan del viaje Europa 2027 (2 dic 2026)"
-SOURCE_AVIANCA = "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
+SOURCE_AVIANCA = "E-ticket Avianca (emitido 23 oct 2026)"
 
 WEEKDAYS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
@@ -196,10 +196,10 @@ day(
             dur=55,
             inferred=False,
             notes="Avianca, tarifa Classic. Asientos: Verónica 04A, Oscar 04B, Bernarda 04C. Una pieza de equipaje en bodega por persona.",
-            detail="Confirmado. Reserva Avianca AMDZQR.",
+            detail="Confirmado. Código de reserva en el e-ticket.",
             desc="Llegar al aeropuerto José María Córdova al menos 2 horas antes. Tener a la mano el pasaporte de los tres y los e-tickets en el celular. Check-in y entrega de maletas en el mostrador de Avianca.",
-            costs=[C("Tiquetes Avianca AMDZQR, ida y regreso (total por persona)", 3305041, "COP")],
-            res="AMDZQR",
+            costs=[C("Tiquetes Avianca, ida y regreso (total por persona)", 3305041, "COP")],
+            res="Código de reserva en el e-ticket",
             source=SOURCE_AVIANCA,
             bring=["Pasaporte de cada uno", "E-tickets (PDF) en el celular"],
             dont=["Dar por hecho que el equipaje de mano va incluido: el e-ticket confirma una pieza en bodega"],
@@ -216,10 +216,10 @@ day(
             dur=610,
             inferred=False,
             notes="Avianca, Terminal 1 en Bogotá. Asientos: Verónica 14D, Oscar 14E, Bernarda 14F.",
-            detail="Confirmado. Reserva Avianca AMDZQR.",
+            detail="Confirmado. Código de reserva en el e-ticket.",
             desc="Conexión de 2 h 30 min en Bogotá, en la misma terminal. Llegada el lunes 22 de marzo a las 08:15 al aeropuerto de El Prat. Es un vuelo nocturno: conviene cenar en Bogotá y llevar algo para dormir.",
             flags=[F("CONEXION_BOG", "low", "Conexión de 2 h 30 min en Bogotá, en la misma terminal.")],
-            res="AMDZQR",
+            res="Código de reserva en el e-ticket",
             source=SOURCE_AVIANCA,
         ),
     ],
@@ -230,7 +230,7 @@ day(
             "Pasaporte vigente para los tres. Revisar el requisito de ETIAS/EES y contratar el seguro de viaje con cobertura Schengen antes de salir.",
         )
     ],
-    bring=["Pasaportes vigentes de los tres", "E-tickets y código AMDZQR", "Seguro de viaje con cobertura Schengen", "Adaptador de enchufe tipo C/F", "Medicinas en el equipaje de mano"],
+    bring=["Pasaportes vigentes de los tres", "E-tickets con el código de reserva", "Seguro de viaje con cobertura Schengen", "Adaptador de enchufe tipo C/F", "Medicinas en el equipaje de mano"],
     avoid=["Dar por hecho que el equipaje de mano va incluido sin revisar la tarifa"],
 )
 
@@ -442,11 +442,13 @@ day(
             "11:30",
             "Misa Crismal (Jueves Santo), Basílica de San Pedro",
             "misa",
-            "walk_in",
+            "needs_reservation",
             to=P("SAN_PEDRO_BASI"),
             mode="walk",
-            detail="Entrada libre, sin boleto. Llegar temprano.",
+            detail="Boleto gratuito, con cupo limitado: solicitarlo a la Prefectura de la Casa Pontificia (eventi.pontificalisdomus.va) cuando el evento aparezca en su calendario. Llegar temprano.",
             desc="Misa del Papa con la bendición de los santos óleos. En 2026 empezó a las 9:30 (horario del año pasado; confirmar). Hay controles de seguridad y colas. Vestir con hombros y rodillas cubiertos.",
+            flags=[F("BOLETO_CRISMAL", "high", "Faltan los boletos gratuitos para la Misa Crismal. El cupo es limitado y la solicitud puede no ser aprobada.")],
+            res="Solicitud de boletos en eventi.pontificalisdomus.va",
         ),
         E(
             "15:30",
@@ -493,10 +495,12 @@ day(
             "18:30",
             "Celebración de la Pasión del Señor, Basílica de San Pedro",
             "misa",
-            "walk_in",
+            "needs_reservation",
             to=P("SAN_PEDRO_BASI"),
-            detail="Entrada libre, sin boleto.",
+            detail="Boleto gratuito, con cupo limitado: solicitarlo a la Prefectura de la Casa Pontificia (eventi.pontificalisdomus.va) cuando el evento aparezca en su calendario.",
             desc="Celebración litúrgica de Viernes Santo presidida por el Papa. En 2026 empezó a las 17:00. Es un acto litúrgico: no hay guía. Vestir con hombros y rodillas cubiertos.",
+            flags=[F("BOLETO_PASION", "high", "Faltan los boletos gratuitos para la Pasión del Señor. El cupo es limitado y la solicitud puede no ser aprobada.")],
+            res="Solicitud de boletos en eventi.pontificalisdomus.va",
         ),
         E(
             "18:45",
@@ -577,11 +581,12 @@ day(
             "23:30",
             "Vigilia Pascual en San Pedro (opcional)",
             "misa",
-            "walk_in",
+            "needs_reservation",
             to=P("SAN_PEDRO_BASI"),
-            detail="Entrada libre, sin boleto. Opcional: es larga y termina de noche.",
+            detail="Boleto gratuito, con cupo limitado: solicitarlo a la Prefectura de la Casa Pontificia (eventi.pontificalisdomus.va) cuando el evento aparezca en su calendario. Opcional: es larga y termina de noche.",
             desc="La Vigilia Pascual empieza en la noche del sábado. En 2026 empezó a las 21:00. Es opcional: si el grupo está cansado, se puede omitir sin perder nada del programa.",
-            flags=[F("VIGILIA_OPCIONAL", "low", "Vigilia opcional: larga y termina de noche.")],
+            flags=[F("BOLETO_VIGILIA", "high", "Faltan los boletos gratuitos para la Vigilia Pascual. El cupo es limitado y la solicitud puede no ser aprobada."), F("VIGILIA_OPCIONAL", "low", "Vigilia opcional: larga y termina de noche.")],
+            res="Solicitud de boletos en eventi.pontificalisdomus.va",
         ),
     ],
     bring=["Entrada guiada impresa o en el celular", "Abrigo para la noche (vigilia)"],
@@ -617,7 +622,7 @@ day(
             "misa",
             "walk_in",
             to=P("SAN_PEDRO"),
-            detail="Entrada libre. Confirmar si la misa pide boleto.",
+            detail="En 2026 no pidió boleto. Confirmar para 2027.",
             desc="Misa de Pascua presidida por el Papa en la plaza. En 2026 empezó a las 10:15: horario del año pasado. Llegar 1 h 30 min antes. Es un acto religioso: no hay guía.",
             flags=[
                 F(
@@ -1329,9 +1334,9 @@ day(
             dur=655,
             inferred=False,
             notes="Avianca. Asientos: Verónica 12D, Oscar 12E, Bernarda 12F. Una pieza de equipaje en bodega por persona.",
-            detail="Confirmado. Reserva Avianca AMDZQR.",
+            detail="Confirmado. Código de reserva en el e-ticket.",
             desc="Check-in en el mostrador de Avianca. Llegada a Bogotá a las 17:45 y conexión con el vuelo de las 20:15 a Medellín.",
-            res="AMDZQR",
+            res="Código de reserva en el e-ticket",
             source=SOURCE_AVIANCA,
         ),
         E(
@@ -1346,9 +1351,9 @@ day(
             dur=60,
             inferred=False,
             notes="Avianca. Asientos: Verónica 04A, Oscar 04B, Bernarda 04C.",
-            detail="Confirmado. Reserva Avianca AMDZQR.",
+            detail="Confirmado. Código de reserva en el e-ticket.",
             desc="Llegada a Medellín a las 21:15. Fin del viaje.",
-            res="AMDZQR",
+            res="Código de reserva en el e-ticket",
             source=SOURCE_AVIANCA,
         ),
     ],
@@ -1371,7 +1376,7 @@ BOOKING_LADDER = [
     {
         "when": "Ya mismo",
         "title": "Boletos gratuitos para la Audiencia General y las celebraciones del Papa",
-        "detail": "Solicitar en la Prefectura de la Casa Pontificia. Hay que registrarse antes de pedir el boleto.",
+        "detail": "Piden boleto la Audiencia General (24 mar), la Misa Crismal (25 mar), la Pasión del Señor (26 mar) y la Vigilia Pascual (27 mar). El cupo es limitado. Registrarse en la Prefectura de la Casa Pontificia y pedir cada boleto cuando el evento aparezca en su calendario.",
         "href": "https://eventi.pontificalisdomus.va/?lang=en-us",
         "linkLabel": "Solicitar en la Prefectura",
     },

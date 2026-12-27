@@ -39,16 +39,17 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 
 | Estado | Significado |
 |---|---|
-| `ready` | Confirmado (vuelos Avianca AMDZQR) |
-| `needs_reservation` | Hay que reservar (hoteles, trenes, vuelos internos, visitas guiadas) |
+| `ready` | Confirmado (vuelos Avianca) |
+| `needs_reservation` | Hay que reservar (hoteles, trenes, vuelos internos, visitas guiadas) o pedir boleto gratuito (audiencia y celebraciones del Papa en la basílica) |
 | `needs_ticket` | Falta comprar entrada (Casa Batlló, solo con audioguía) |
-| `walk_in` | Entrada libre o sin reserva (misas y actos del Papa, Vía Crucis) |
+| `walk_in` | Entrada libre o sin reserva (Misa de Pascua, Urbi et Orbi, Regina Caeli, Vía Crucis) |
 
 ## Fuentes
 
-- **Vuelos y asientos:** e-tickets Avianca de Oscar, Verónica y Bernarda (reserva AMDZQR, emitida el 23 oct 2026).
+- **Vuelos y asientos:** e-tickets Avianca de Oscar, Verónica y Bernarda (emitidos el 23 oct 2026).
 - **Audiencia General (24 mar):** calendario de la Prefectura de la Casa Pontificia.
 - **Horarios de Semana Santa:** calendario de vatican.va de 2026. Los de 2027 aún no están publicados.
+- **Boletos de Semana Santa:** oficina de visitantes del Pontifical North American College (pnac.org), revisada el 27 dic 2026.
 - **Visitas guiadas:** páginas de Civitatis revisadas el 2 dic 2026 (precios de referencia, no de disponibilidad).
 
 ## Pendientes antes de viajar
@@ -56,5 +57,6 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 - Dirección exacta de la casa de la hija de doña Bernarda en Barcelona.
 - Comprar vuelo Barcelona → Roma (23 mar), tren Roma → Florencia (30 mar) y vuelo directo Florencia → Barcelona (2 abr).
 - Elegir hotel en Roma y Florencia (las tres opciones de cada ciudad están en su check-in).
+- Pedir los boletos gratuitos de la Audiencia General, la Misa Crismal, la Pasión del Señor y la Vigilia Pascual.
 - Confirmar horarios de Semana Santa 2027 cuando el Vaticano los publique.
 - Verificar ETIAS/EES y el seguro de viaje con cobertura Schengen.

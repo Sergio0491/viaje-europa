@@ -37,7 +37,7 @@
       {
         "when": "Ya mismo",
         "title": "Boletos gratuitos para la Audiencia General y las celebraciones del Papa",
-        "detail": "Solicitar en la Prefectura de la Casa Pontificia. Hay que registrarse antes de pedir el boleto.",
+        "detail": "Piden boleto la Audiencia General (24 mar), la Misa Crismal (25 mar), la Pasión del Señor (26 mar) y la Vigilia Pascual (27 mar). El cupo es limitado. Registrarse en la Prefectura de la Casa Pontificia y pedir cada boleto cuando el evento aparezca en su calendario.",
         "href": "https://eventi.pontificalisdomus.va/?lang=en-us",
         "linkLabel": "Solicitar en la Prefectura"
       },
@@ -148,16 +148,16 @@
             }
           ],
           "bookingStatus": "ready",
-          "bookingDetail": "Confirmado. Reserva Avianca AMDZQR.",
+          "bookingDetail": "Confirmado. Código de reserva en el e-ticket.",
           "costs": [
             {
-              "item": "Tiquetes Avianca AMDZQR, ida y regreso (total por persona)",
+              "item": "Tiquetes Avianca, ida y regreso (total por persona)",
               "amount": 3305041,
               "currency": "COP",
               "perPerson": true
             }
           ],
-          "reservation": "AMDZQR",
+          "reservation": "Código de reserva en el e-ticket",
           "bring": [
             "Pasaporte de cada uno",
             "E-tickets (PDF) en el celular"
@@ -165,7 +165,7 @@
           "dontBring": [
             "Dar por hecho que el equipaje de mano va incluido: el e-ticket confirma una pieza en bodega"
           ],
-          "source": "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
+          "source": "E-ticket Avianca (emitido 23 oct 2026)"
         },
         {
           "image": null,
@@ -222,12 +222,12 @@
             }
           ],
           "bookingStatus": "ready",
-          "bookingDetail": "Confirmado. Reserva Avianca AMDZQR.",
+          "bookingDetail": "Confirmado. Código de reserva en el e-ticket.",
           "costs": [],
-          "reservation": "AMDZQR",
+          "reservation": "Código de reserva en el e-ticket",
           "bring": [],
           "dontBring": [],
-          "source": "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
+          "source": "E-ticket Avianca (emitido 23 oct 2026)"
         }
       ],
       "foodBudgetEUR": 15,
@@ -241,7 +241,7 @@
       "dayEssentials": {
         "bring": [
           "Pasaportes vigentes de los tres",
-          "E-tickets y código AMDZQR",
+          "E-tickets con el código de reserva",
           "Seguro de viaje con cobertura Schengen",
           "Adaptador de enchufe tipo C/F",
           "Medicinas en el equipaje de mano"
@@ -1015,7 +1015,13 @@
           "category": "misa",
           "track": "all",
           "endOfDay": false,
-          "flags": [],
+          "flags": [
+            {
+              "code": "BOLETO_CRISMAL",
+              "severity": "high",
+              "message": "Faltan los boletos gratuitos para la Misa Crismal. El cupo es limitado y la solicitud puede no ser aprobada."
+            }
+          ],
           "description": "Misa del Papa con la bendición de los santos óleos. En 2026 empezó a las 9:30 (horario del año pasado; confirmar). Hay controles de seguridad y colas. Vestir con hombros y rodillas cubiertos.",
           "from": null,
           "to": {
@@ -1047,10 +1053,10 @@
               "going": true
             }
           ],
-          "bookingStatus": "walk_in",
-          "bookingDetail": "Entrada libre, sin boleto. Llegar temprano.",
+          "bookingStatus": "needs_reservation",
+          "bookingDetail": "Boleto gratuito, con cupo limitado: solicitarlo a la Prefectura de la Casa Pontificia (eventi.pontificalisdomus.va) cuando el evento aparezca en su calendario. Llegar temprano.",
           "costs": [],
-          "reservation": "",
+          "reservation": "Solicitud de boletos en eventi.pontificalisdomus.va",
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
@@ -1207,7 +1213,13 @@
           "category": "misa",
           "track": "all",
           "endOfDay": false,
-          "flags": [],
+          "flags": [
+            {
+              "code": "BOLETO_PASION",
+              "severity": "high",
+              "message": "Faltan los boletos gratuitos para la Pasión del Señor. El cupo es limitado y la solicitud puede no ser aprobada."
+            }
+          ],
           "description": "Celebración litúrgica de Viernes Santo presidida por el Papa. En 2026 empezó a las 17:00. Es un acto litúrgico: no hay guía. Vestir con hombros y rodillas cubiertos.",
           "from": null,
           "to": {
@@ -1239,10 +1251,10 @@
               "going": true
             }
           ],
-          "bookingStatus": "walk_in",
-          "bookingDetail": "Entrada libre, sin boleto.",
+          "bookingStatus": "needs_reservation",
+          "bookingDetail": "Boleto gratuito, con cupo limitado: solicitarlo a la Prefectura de la Casa Pontificia (eventi.pontificalisdomus.va) cuando el evento aparezca en su calendario.",
           "costs": [],
-          "reservation": "",
+          "reservation": "Solicitud de boletos en eventi.pontificalisdomus.va",
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
@@ -1569,6 +1581,11 @@
           "endOfDay": false,
           "flags": [
             {
+              "code": "BOLETO_VIGILIA",
+              "severity": "high",
+              "message": "Faltan los boletos gratuitos para la Vigilia Pascual. El cupo es limitado y la solicitud puede no ser aprobada."
+            },
+            {
               "code": "VIGILIA_OPCIONAL",
               "severity": "low",
               "message": "Vigilia opcional: larga y termina de noche."
@@ -1605,10 +1622,10 @@
               "going": true
             }
           ],
-          "bookingStatus": "walk_in",
-          "bookingDetail": "Entrada libre, sin boleto. Opcional: es larga y termina de noche.",
+          "bookingStatus": "needs_reservation",
+          "bookingDetail": "Boleto gratuito, con cupo limitado: solicitarlo a la Prefectura de la Casa Pontificia (eventi.pontificalisdomus.va) cuando el evento aparezca en su calendario. Opcional: es larga y termina de noche.",
           "costs": [],
-          "reservation": "",
+          "reservation": "Solicitud de boletos en eventi.pontificalisdomus.va",
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
@@ -1753,7 +1770,7 @@
             }
           ],
           "bookingStatus": "walk_in",
-          "bookingDetail": "Entrada libre. Confirmar si la misa pide boleto.",
+          "bookingDetail": "En 2026 no pidió boleto. Confirmar para 2027.",
           "costs": [],
           "reservation": "",
           "bring": [],
@@ -4496,12 +4513,12 @@
             }
           ],
           "bookingStatus": "ready",
-          "bookingDetail": "Confirmado. Reserva Avianca AMDZQR.",
+          "bookingDetail": "Confirmado. Código de reserva en el e-ticket.",
           "costs": [],
-          "reservation": "AMDZQR",
+          "reservation": "Código de reserva en el e-ticket",
           "bring": [],
           "dontBring": [],
-          "source": "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
+          "source": "E-ticket Avianca (emitido 23 oct 2026)"
         },
         {
           "image": null,
@@ -4552,12 +4569,12 @@
             }
           ],
           "bookingStatus": "ready",
-          "bookingDetail": "Confirmado. Reserva Avianca AMDZQR.",
+          "bookingDetail": "Confirmado. Código de reserva en el e-ticket.",
           "costs": [],
-          "reservation": "AMDZQR",
+          "reservation": "Código de reserva en el e-ticket",
           "bring": [],
           "dontBring": [],
-          "source": "E-ticket Avianca, reserva AMDZQR (emitido 23 oct 2026)"
+          "source": "E-ticket Avianca (emitido 23 oct 2026)"
         }
       ],
       "foodBudgetEUR": 15,
