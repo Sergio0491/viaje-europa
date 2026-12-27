@@ -51,7 +51,7 @@
       {
         "when": "Ya mismo",
         "title": "Vuelos internos: Barcelona → Roma y Florencia → Barcelona",
-        "detail": "Vuelo directo BCN–FCO el jueves 25 de marzo por la mañana (Vueling o ITA) y vuelo Florencia–Barcelona (confirmar que sea directo). Comparar equipaje incluido.",
+        "detail": "Vuelo directo BCN–FCO el jueves 25 de marzo por la mañana (Vueling o ITA) y vuelo Florencia–Barcelona el jueves 1 de abril (confirmar que sea directo). Comparar equipaje incluido.",
         "href": "https://www.vueling.com/",
         "linkLabel": "Ver Vueling"
       },
@@ -624,7 +624,7 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Son 8 noches: 4 en Roma y 4 en Florencia. Lo que no se necesite puede quedarse en la casa. Revisar el equipaje incluido en el vuelo y acostarse temprano: el vuelo ideal sale por la mañana.",
+          "description": "Son 7 noches: 4 en Roma y 3 en Florencia. Lo que no se necesite puede quedarse en la casa. Revisar el equipaje incluido en el vuelo y acostarse temprano: el vuelo ideal sale por la mañana.",
           "from": null,
           "to": {
             "name": "Casa de la hija de doña Bernarda",
@@ -2228,7 +2228,7 @@
             }
           ],
           "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar del lunes 29 de marzo al viernes 2 de abril (4 noches). Habitación triple para 3 personas.",
+          "bookingDetail": "Reservar del lunes 29 de marzo al jueves 1 de abril (3 noches). Habitación triple para 3 personas.",
           "costs": [],
           "reservation": "",
           "bring": [],
@@ -2255,14 +2255,14 @@
       "dayIndex": 9,
       "dayLabel": "Día 9",
       "weekday": "martes",
-      "title": "Primer día en Florencia",
+      "title": "Catedral de Florencia y free tour",
       "city": "Florencia",
-      "summary": "Mañana tranquila por el Mercado Central y Santa Croce; free tour en español por la tarde.",
+      "summary": "Visita guiada a la Catedral con subida a la cúpula por la mañana; free tour en español por la tarde.",
       "mapCenter": {
-        "name": "Piazza San Lorenzo (Florencia)",
-        "query": "Piazza San Lorenzo, Firenze",
-        "lat": 43.7735,
-        "lng": 11.254
+        "name": "Catedral de Florencia (Duomo)",
+        "query": "Duomo di Firenze",
+        "lat": 43.7731,
+        "lng": 11.256
       },
       "hotel": {
         "name": "Florencia: hotel por elegir (3 opciones)",
@@ -2270,28 +2270,33 @@
       },
       "events": [
         {
-          "image": "../img/lugares/san_lorenzo.jpg",
-          "imageCredit": "Foto: Zairon · CC BY 4.0 · Wikimedia Commons",
+          "image": null,
+          "imageCredit": null,
           "id": "2027-03-30-00",
-          "start": "10:00",
-          "end": "13:30",
+          "start": "09:45",
+          "end": "10:00",
           "inferred": true,
-          "title": "Mañana libre: Mercado Central o Santa Croce",
-          "category": "libre",
+          "title": "Caminar a la Catedral",
+          "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Mañana sin afán después de cuatro días intensos en Roma. El Mercado Central queda cerca del hotel y sirve para almorzar.",
-          "from": null,
+          "description": "A pie desde la estación, unos 6 min.",
+          "from": {
+            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
+            "query": "Santa Maria Novella, Firenze",
+            "lat": 43.7752,
+            "lng": 11.247
+          },
           "to": {
-            "name": "Piazza San Lorenzo (Florencia)",
-            "query": "Piazza San Lorenzo, Firenze",
-            "lat": 43.7735,
-            "lng": 11.254
+            "name": "Catedral de Florencia (Duomo)",
+            "query": "Duomo di Firenze",
+            "lat": 43.7731,
+            "lng": 11.256
           },
           "travel": {
             "mode": "walk",
-            "durationMin": 8,
+            "durationMin": 6,
             "notes": "",
             "inferred": true
           },
@@ -2312,8 +2317,123 @@
               "going": true
             }
           ],
-          "bookingStatus": "walk_in",
-          "bookingDetail": "Sin reserva. La basílica de Santa Croce cobra entrada.",
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": "../img/lugares/duomo_flo.jpg",
+          "imageCredit": "Foto: Gary Campbell-Hall · CC BY 2.0 · Wikimedia Commons",
+          "id": "2027-03-30-01",
+          "start": "10:00",
+          "end": "12:30",
+          "inferred": true,
+          "title": "Visita guiada en español: Catedral con subida a la cúpula",
+          "category": "visita",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [
+            {
+              "code": "CUPULA_ESCALERAS",
+              "severity": "medium",
+              "message": "La subida a la cúpula tiene 463 escalones. Confirmar la opción de quedarse en la planta baja."
+            }
+          ],
+          "description": "Guía en persona por la Catedral de Santa Maria del Fiore, el baptisterio y la cúpula de Brunelleschi. La subida tiene 463 escalones. Si doña Bernarda prefiere no subir, puede quedarse por abajo: confirmar con Civitatis si la reserva lo permite.",
+          "from": null,
+          "to": {
+            "name": "Catedral de Florencia (Duomo)",
+            "query": "Duomo di Firenze",
+            "lat": 43.7731,
+            "lng": 11.256
+          },
+          "travel": {
+            "mode": "walk",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "needs_reservation",
+          "bookingDetail": "Reservar tour en español con subida a la cúpula (Civitatis).",
+          "costs": [
+            {
+              "item": "Entrada guiada Catedral con subida a la cúpula (US$95 según Civitatis)",
+              "amount": 80.75,
+              "currency": "EUR",
+              "perPerson": true
+            }
+          ],
+          "reservation": "Entrada guiada en español (Civitatis)",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": "../img/lugares/san_lorenzo.jpg",
+          "imageCredit": "Foto: Zairon · CC BY 4.0 · Wikimedia Commons",
+          "id": "2027-03-30-02",
+          "start": "12:30",
+          "end": "15:30",
+          "inferred": true,
+          "title": "Almuerzo en el Mercado Central y descanso",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "El Mercado Central queda cerca de la Catedral. Descansar en el hotel antes del free tour; si el grupo está cansado, el free tour se puede omitir.",
+          "from": null,
+          "to": {
+            "name": "Piazza San Lorenzo (Florencia)",
+            "query": "Piazza San Lorenzo, Firenze",
+            "lat": 43.7735,
+            "lng": 11.254
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
           "costs": [],
           "reservation": "",
           "bring": [],
@@ -2323,7 +2443,7 @@
         {
           "image": "../img/lugares/san_lorenzo.jpg",
           "imageCredit": "Foto: Zairon · CC BY 4.0 · Wikimedia Commons",
-          "id": "2027-03-30-01",
+          "id": "2027-03-30-03",
           "start": "16:00",
           "end": "18:15",
           "inferred": true,
@@ -2387,11 +2507,11 @@
           "Agua"
         ],
         "avoid": [
-          "Llenar la mañana: es el día para descansar de Roma"
+          "Llegar tarde a la reserva de la cúpula"
         ]
       },
-      "perPersonTotalEUR": 30,
-      "perPersonTotalCOP": 112860
+      "perPersonTotalEUR": 110.75,
+      "perPersonTotalCOP": 416642
     },
     {
       "date": "2027-03-31",
@@ -2699,206 +2819,6 @@
       "dayIndex": 11,
       "dayLabel": "Día 11",
       "weekday": "jueves",
-      "title": "Catedral de Florencia con subida a la cúpula",
-      "city": "Florencia",
-      "summary": "Visita guiada a la Catedral y subida a la cúpula por la mañana; tarde libre en Florencia.",
-      "mapCenter": {
-        "name": "Catedral de Florencia (Duomo)",
-        "query": "Duomo di Firenze",
-        "lat": 43.7731,
-        "lng": 11.256
-      },
-      "hotel": {
-        "name": "Florencia: hotel por elegir (3 opciones)",
-        "group": "Florencia (Santa Maria Novella)"
-      },
-      "events": [
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-01-00",
-          "start": "08:45",
-          "end": "09:00",
-          "inferred": true,
-          "title": "Caminar a la Catedral",
-          "category": "traslado",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "A pie desde la estación, unos 6 min.",
-          "from": {
-            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
-            "query": "Santa Maria Novella, Firenze",
-            "lat": 43.7752,
-            "lng": 11.247
-          },
-          "to": {
-            "name": "Catedral de Florencia (Duomo)",
-            "query": "Duomo di Firenze",
-            "lat": 43.7731,
-            "lng": 11.256
-          },
-          "travel": {
-            "mode": "walk",
-            "durationMin": 6,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "na",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": "../img/lugares/duomo_flo.jpg",
-          "imageCredit": "Foto: Gary Campbell-Hall · CC BY 2.0 · Wikimedia Commons",
-          "id": "2027-04-01-01",
-          "start": "09:00",
-          "end": "11:30",
-          "inferred": true,
-          "title": "Visita guiada en español: Catedral con subida a la cúpula",
-          "category": "visita",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [
-            {
-              "code": "CUPULA_ESCALERAS",
-              "severity": "medium",
-              "message": "La subida a la cúpula tiene 463 escalones. Confirmar la opción de quedarse en la planta baja."
-            }
-          ],
-          "description": "Guía en persona por la Catedral de Santa Maria del Fiore, el baptisterio y la cúpula de Brunelleschi. La subida tiene 463 escalones. Si doña Bernarda prefiere no subir, puede quedarse por abajo: confirmar con Civitatis si la reserva lo permite.",
-          "from": null,
-          "to": {
-            "name": "Catedral de Florencia (Duomo)",
-            "query": "Duomo di Firenze",
-            "lat": 43.7731,
-            "lng": 11.256
-          },
-          "travel": {
-            "mode": "walk",
-            "durationMin": 0,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar tour en español con subida a la cúpula (Civitatis).",
-          "costs": [
-            {
-              "item": "Entrada guiada Catedral con subida a la cúpula (US$95 según Civitatis)",
-              "amount": 80.75,
-              "currency": "EUR",
-              "perPerson": true
-            }
-          ],
-          "reservation": "Entrada guiada en español (Civitatis)",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
-        {
-          "image": null,
-          "imageCredit": null,
-          "id": "2027-04-01-02",
-          "start": "12:00",
-          "end": "15:00",
-          "inferred": true,
-          "title": "Almuerzo libre y tarde en el centro",
-          "category": "libre",
-          "track": "all",
-          "endOfDay": false,
-          "flags": [],
-          "description": "Almuerzo libre. Tarde para pasear sin programa: Santa Croce o el Mercado Central.",
-          "from": null,
-          "to": null,
-          "travel": {
-            "mode": "none",
-            "durationMin": 0,
-            "notes": "",
-            "inferred": true
-          },
-          "participants": [
-            {
-              "id": "oscar",
-              "name": "Oscar Arley Franco Garzón",
-              "going": true
-            },
-            {
-              "id": "veronica",
-              "name": "Verónica Andrea Gil Silva",
-              "going": true
-            },
-            {
-              "id": "bernarda",
-              "name": "Bernarda de Jesús Garzón de Franco",
-              "going": true
-            }
-          ],
-          "bookingStatus": "na",
-          "bookingDetail": "Sin reserva.",
-          "costs": [],
-          "reservation": "",
-          "bring": [],
-          "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        }
-      ],
-      "foodBudgetEUR": 30,
-      "dayFlags": [],
-      "dayEssentials": {
-        "bring": [
-          "Calzado cómodo",
-          "Agua"
-        ],
-        "avoid": [
-          "Llegar tarde a la reserva de la cúpula"
-        ]
-      },
-      "perPersonTotalEUR": 110.75,
-      "perPersonTotalCOP": 416642
-    },
-    {
-      "date": "2027-04-02",
-      "dayIndex": 12,
-      "dayLabel": "Día 12",
-      "weekday": "viernes",
       "title": "Vuelo directo a Barcelona",
       "city": "Florencia → Barcelona",
       "summary": "Check-out en Florencia y vuelo directo a Barcelona. Llegada a la casa de la hija de doña Bernarda por la tarde.",
@@ -2916,7 +2836,7 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-04-02-00",
+          "id": "2027-04-01-00",
           "start": "10:15",
           "end": "11:00",
           "inferred": true,
@@ -2972,11 +2892,11 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-04-02-01",
+          "id": "2027-04-01-01",
           "start": "12:50",
           "end": "14:40",
           "inferred": true,
-          "title": "Vuelo directo Vueling VY6075: Florencia → Barcelona",
+          "title": "Vuelo directo Vueling: Florencia → Barcelona",
           "category": "vuelo",
           "track": "all",
           "endOfDay": false,
@@ -2984,10 +2904,10 @@
             {
               "code": "VUELO_SIN_COMPRAR",
               "severity": "high",
-              "message": "Vueling VY6075 sin comprar; verificar el horario exacto para el 2 de abril."
+              "message": "Vuelo sin comprar. Confirmar qué vuelos directos hay el jueves 1 de abril y ajustar las horas del día."
             }
           ],
-          "description": "Horario de referencia: 12:50 a 14:40, vigente desde el 28 de marzo de 2027 según Flight.info. Verificar en la web de Vueling antes de comprar. Los tres deben viajar en el mismo vuelo.",
+          "description": "El horario de 12:50 a 14:40 es el del VY6075 que se había tomado para el viernes 2 de abril; falta confirmar que opere el jueves 1. Los jueves de enero solo aparecen vuelos directos a las 08:15 y a las 22:05. Verificar en la web de Vueling antes de comprar. Los tres deben viajar en el mismo vuelo.",
           "from": {
             "name": "Aeropuerto de Florencia Peretola (FLR)",
             "query": "Aeropuerto Firenze Peretola",
@@ -3003,7 +2923,7 @@
           "travel": {
             "mode": "flight",
             "durationMin": 110,
-            "notes": "Vuelo directo de unas 1 h 50 min. Horario de referencia (VY6075), por verificar con Vueling.",
+            "notes": "Vuelo directo de unas 1 h 50 min. Horario de referencia, por verificar con Vueling.",
             "inferred": true
           },
           "participants": [
@@ -3024,7 +2944,7 @@
             }
           ],
           "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Vueling VY6075, directo Florencia–Barcelona, para los tres.",
+          "bookingDetail": "Por comprar. Vueling, directo Florencia–Barcelona, jueves 1 de abril, para los tres.",
           "costs": [],
           "reservation": "",
           "bring": [],
@@ -3034,7 +2954,7 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-04-02-02",
+          "id": "2027-04-01-02",
           "start": "15:00",
           "end": "15:45",
           "inferred": true,
@@ -3110,13 +3030,97 @@
       "perPersonTotalCOP": 75240
     },
     {
+      "date": "2027-04-02",
+      "dayIndex": 12,
+      "dayLabel": "Día 12",
+      "weekday": "viernes",
+      "title": "Día libre en casa",
+      "city": "Barcelona",
+      "summary": "Día de descanso después de Italia, sin programa.",
+      "mapCenter": {
+        "name": "Casa de la hija de doña Bernarda",
+        "query": "Barcelona centro (dirección por confirmar)",
+        "lat": 41.3874,
+        "lng": 2.1686
+      },
+      "hotel": {
+        "name": "Casa de la hija de doña Bernarda",
+        "group": "Casa de la hija (Barcelona)"
+      },
+      "events": [
+        {
+          "image": null,
+          "imageCredit": null,
+          "id": "2027-04-02-00",
+          "start": "09:00",
+          "end": "20:00",
+          "inferred": true,
+          "title": "Día libre en casa",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Día sin actividades programadas. Ideas sin reserva: paseo por la Barceloneta, mercado de La Boqueria o un paseo por el puerto.",
+          "from": null,
+          "to": {
+            "name": "Casa de la hija de doña Bernarda",
+            "query": "Barcelona centro (dirección por confirmar)",
+            "lat": 41.3874,
+            "lng": 2.1686
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        }
+      ],
+      "foodBudgetEUR": 25,
+      "dayFlags": [],
+      "dayEssentials": {
+        "bring": [
+          "Lo que necesiten para el día"
+        ],
+        "avoid": [
+          "Reservar actividades para hoy: el día es libre"
+        ]
+      },
+      "perPersonTotalEUR": 25,
+      "perPersonTotalCOP": 94050
+    },
+    {
       "date": "2027-04-03",
       "dayIndex": 13,
       "dayLabel": "Día 13",
       "weekday": "sábado",
       "title": "Día libre en casa",
       "city": "Barcelona",
-      "summary": "Día de descanso después del vuelo, sin programa, para que doña Bernarda y la familia se recuperen del viaje.",
+      "summary": "Segundo día libre en familia, antes del partido del domingo.",
       "mapCenter": {
         "name": "Casa de la hija de doña Bernarda",
         "query": "Barcelona centro (dirección por confirmar)",
