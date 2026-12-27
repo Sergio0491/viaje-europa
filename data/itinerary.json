@@ -35,13 +35,6 @@
         "linkLabel": "Solicitar en la Prefectura"
       },
       {
-        "when": "Ya mismo (la venta de trenes abre unos 4 meses antes)",
-        "title": "Tren Roma–Florencia (lunes 29 de marzo, hacia las 16:00)",
-        "detail": "Frecciarossa de Trenitalia. Es festivo en Italia. Los precios suben al acercarse la fecha.",
-        "href": "https://www.trenitalia.com/",
-        "linkLabel": "Ver Trenitalia"
-      },
-      {
         "when": "Apenas abra la venta",
         "title": "Entradas FC Barcelona vs Sevilla (Camp Nou, domingo 4 abr 2027)",
         "detail": "Partido de La Liga en el Camp Nou. Horario y precio por anunciar. Comprar las tres entradas juntas.",
@@ -1947,7 +1940,7 @@
       "weekday": "lunes",
       "title": "Lunes de Pascua: Regina Caeli y tren a Florencia",
       "city": "Roma → Florencia",
-      "summary": "Regina Caeli con el Papa al mediodía en San Pedro y tren a Florencia por la tarde.",
+      "summary": "Regina Caeli con el Papa al mediodía en San Pedro y tren a Florencia a las 14:30.",
       "mapCenter": {
         "name": "Plaza de San Pedro",
         "query": "Plaza de San Pedro, Ciudad del Vaticano",
@@ -1971,7 +1964,7 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "El check-out es hasta las 10:00. Dejar las maletas en la recepción: en la plaza no se puede entrar con equipaje grande. Según portales de reservas el hotel las guarda; confirmarlo, y a qué hora se pueden recoger.",
+          "description": "El check-out es hasta las 10:00. Dejar las maletas en la recepción: en la plaza no se puede entrar con equipaje grande. Según portales de reservas el hotel las guarda; confirmarlo, y pedir recogerlas hacia las 12:45. Dejar pedido el taxi para las 13:00.",
           "from": null,
           "to": {
             "name": "Viale Giulio Cesare Guest House (Roma)",
@@ -2015,14 +2008,14 @@
           "imageCredit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
           "id": "2027-03-29-01",
           "start": "12:00",
-          "end": "12:30",
+          "end": "12:20",
           "inferred": true,
           "title": "Regina Caeli (Plaza de San Pedro)",
           "category": "papal",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Rezo del Regina Caeli del Lunes de Pascua con el Papa, al mediodía. Llegar antes de las 11:30. Es un acto religioso: no hay guía.",
+          "description": "Rezo del Regina Caeli del Lunes de Pascua con el Papa, al mediodía. Llegar antes de las 11:30. Ubicarse cerca de una salida de la plaza y volver al hotel apenas termine: el tren sale a las 14:30.",
           "from": null,
           "to": {
             "name": "Plaza de San Pedro",
@@ -2065,16 +2058,27 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-29-02",
-          "start": "12:45",
-          "end": "14:15",
+          "start": "12:20",
+          "end": "13:00",
           "inferred": true,
-          "title": "Almuerzo en Prati y recoger maletas",
-          "category": "libre",
+          "title": "Volver al hotel y recoger maletas",
+          "category": "traslado",
           "track": "all",
           "endOfDay": false,
-          "flags": [],
-          "description": "Es festivo en Italia: conviene reservar el almuerzo.",
-          "from": null,
+          "flags": [
+            {
+              "code": "TIEMPO_JUSTO",
+              "severity": "medium",
+              "message": "Tiempo justo entre el Regina Caeli y el tren de las 14:30. Salir del hotel a más tardar a las 13:20."
+            }
+          ],
+          "description": "Recoger las maletas y salir. Hoy no alcanza para almorzar sentados en Prati.",
+          "from": {
+            "name": "Plaza de San Pedro",
+            "query": "Plaza de San Pedro, Ciudad del Vaticano",
+            "lat": 41.9022,
+            "lng": 12.4539
+          },
           "to": {
             "name": "Viale Giulio Cesare Guest House (Roma)",
             "query": "Viale Giulio Cesare 183, 00192 Roma",
@@ -2082,9 +2086,9 @@
             "lng": 12.4577
           },
           "travel": {
-            "mode": "none",
-            "durationMin": 0,
-            "notes": "",
+            "mode": "walk",
+            "durationMin": 15,
+            "notes": "A pie, unos 15 min; más con la salida de la gente de la plaza.",
             "inferred": true
           },
           "participants": [
@@ -2116,15 +2120,15 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-29-03",
-          "start": "14:15",
-          "end": "15:15",
+          "start": "13:00",
+          "end": "13:40",
           "inferred": true,
           "title": "Traslado a Termini",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Llegar a Termini con 30 min de anticipación.",
+          "description": "Es festivo y puede haber calles cerradas cerca del Vaticano. Si el taxi no aparece, tomar el metro.",
           "from": {
             "name": "Viale Giulio Cesare Guest House (Roma)",
             "query": "Viale Giulio Cesare 183, 00192 Roma",
@@ -2172,37 +2176,26 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-29-04",
-          "start": "16:00",
-          "end": "17:30",
+          "start": "13:40",
+          "end": "14:15",
           "inferred": true,
-          "title": "Tren Frecciarossa: Roma Termini → Firenze Santa Maria Novella",
-          "category": "tren",
+          "title": "Almuerzo ligero en Termini",
+          "category": "libre",
           "track": "all",
           "endOfDay": false,
-          "flags": [
-            {
-              "code": "TREN_SIN_RESERVA",
-              "severity": "high",
-              "message": "Tren Roma–Florencia sin comprar. En Semana Santa los trenes se llenan."
-            }
-          ],
-          "description": "Tren directo. En Frecciarossa el billete trae asiento asignado: comprar los tres juntos para sentarse juntos.",
-          "from": {
+          "flags": [],
+          "description": "Comprar algo en la estación para comer ahí o en el tren. Estar en el andén a las 14:15.",
+          "from": null,
+          "to": {
             "name": "Estación Roma Termini",
             "query": "Stazione Roma Termini",
             "lat": 41.901,
             "lng": 12.5018
           },
-          "to": {
-            "name": "Estación Firenze Santa Maria Novella",
-            "query": "Stazione Firenze Santa Maria Novella",
-            "lat": 43.7762,
-            "lng": 11.2483
-          },
           "travel": {
-            "mode": "tren",
-            "durationMin": 90,
-            "notes": "Frecciarossa (Trenitalia), unos 1 h 30 min.",
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
             "inferred": true
           },
           "participants": [
@@ -2222,8 +2215,8 @@
               "going": true
             }
           ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Buscar una salida hacia las 16:00 del lunes 29 de marzo. Precio por cotizar.",
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
           "costs": [],
           "reservation": "",
           "bring": [],
@@ -2234,8 +2227,70 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-29-05",
-          "start": "17:45",
-          "end": "18:15",
+          "start": "14:30",
+          "end": "16:05",
+          "inferred": true,
+          "title": "Tren Frecciarossa 9424: Roma Termini → Firenze Santa Maria Novella",
+          "category": "tren",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [
+            {
+              "code": "LLEGADA_POR_CONFIRMAR",
+              "severity": "low",
+              "message": "Hora de llegada a Florencia estimada: confirmarla en el billete."
+            }
+          ],
+          "description": "La salida a las 14:30 está confirmada. La llegada a las 16:05 es un cálculo con la duración habitual, de cerca de 1 h 35 min: revisar el billete. También revisar ahí el coche y los asientos.",
+          "from": {
+            "name": "Estación Roma Termini",
+            "query": "Stazione Roma Termini",
+            "lat": 41.901,
+            "lng": 12.5018
+          },
+          "to": {
+            "name": "Estación Firenze Santa Maria Novella",
+            "query": "Stazione Firenze Santa Maria Novella",
+            "lat": 43.7762,
+            "lng": 11.2483
+          },
+          "travel": {
+            "mode": "tren",
+            "durationMin": 95,
+            "notes": "Frecciarossa 9424 (Trenitalia). Salida a las 14:30; llegada estimada.",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "ready",
+          "bookingDetail": "Comprado. Falta anotar el precio y la hora de llegada.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Tren y hora de salida indicados por la familia (27 dic 2026)"
+        },
+        {
+          "image": null,
+          "imageCredit": null,
+          "id": "2027-03-29-06",
+          "start": "16:20",
+          "end": "17:00",
           "inferred": true,
           "title": "Check-in en Hotel Canada (Florencia)",
           "category": "hotel",
@@ -2298,6 +2353,62 @@
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": "../img/lugares/duomo_flo.jpg",
+          "imageCredit": "Foto: Gary Campbell-Hall · CC BY 2.0 · Wikimedia Commons",
+          "id": "2027-03-29-07",
+          "start": "18:00",
+          "end": "20:00",
+          "inferred": true,
+          "title": "Primer paseo por la Catedral y cena",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Paseo corto y opcional para ver la Catedral por fuera, a unos 4 min del hotel, y cenar cerca. Es festivo: confirmar qué restaurantes abren.",
+          "from": {
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
+          },
+          "to": {
+            "name": "Catedral de Florencia (Duomo)",
+            "query": "Duomo di Firenze",
+            "lat": 43.7731,
+            "lng": 11.256
+          },
+          "travel": {
+            "mode": "walk",
+            "durationMin": 4,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "walk_in",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         }
       ],
       "foodBudgetEUR": 30,
@@ -2305,10 +2416,11 @@
       "dayEssentials": {
         "bring": [
           "Billetes de tren impresos o en el celular",
-          "Agua y sombrero"
+          "Agua y sombrero",
+          "Algo de comer"
         ],
         "avoid": [
-          "Comprar un tren antes de las 15:30: no alcanza el tiempo después del Regina Caeli"
+          "Quedarse en la plaza después del Regina Caeli: el tren sale a las 14:30"
         ]
       },
       "perPersonTotalEUR": 30,
