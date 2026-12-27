@@ -852,8 +852,15 @@
             }
           ],
           "bookingStatus": "ready",
-          "bookingDetail": "Ryanair FR6341. Falta anotar el precio y el equipaje incluido.",
-          "costs": [],
+          "bookingDetail": "Comprado. Total para los tres: 694.897 COP. Falta anotar el equipaje incluido.",
+          "costs": [
+            {
+              "item": "Vuelo Ryanair FR6341 (parte por persona de 694.897 COP)",
+              "amount": 231632,
+              "currency": "COP",
+              "perPerson": true
+            }
+          ],
           "reservation": "",
           "bring": [],
           "dontBring": [],
@@ -993,7 +1000,7 @@
         ]
       },
       "perPersonTotalEUR": 30,
-      "perPersonTotalCOP": 921498
+      "perPersonTotalCOP": 1153130
     },
     {
       "date": "2027-03-26",

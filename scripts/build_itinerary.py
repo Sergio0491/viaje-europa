@@ -388,8 +388,9 @@ day(
             mode="flight",
             dur=115,
             notes="Vuelo directo de Ryanair, 1 h 55 min. Sale de la Terminal 2 de El Prat y llega a la Terminal 1 de Fiumicino.",
-            detail="Ryanair FR6341. Falta anotar el precio y el equipaje incluido.",
+            detail="Comprado. Total para los tres: 694.897 COP. Falta anotar el equipaje incluido.",
             desc="Sale a las 18:35 y llega a las 20:30. Revisar qué equipaje incluye la tarifa y hacer el check-in por internet: Ryanair cobra por hacerlo en el aeropuerto.",
+            costs=[C("Vuelo Ryanair FR6341 (parte por persona de 694.897 COP)", 231632, "COP")],
             flags=[F("EQUIPAJE_RYANAIR", "medium", "Confirmar qué maletas incluye la tarifa de Ryanair y volver a revisar la hora unos días antes del viaje.")],
             inferred=False,
             source="Vuelo y horario indicados por la familia (27 dic 2026)",
@@ -1571,7 +1572,7 @@ DAY_TEMPLATE = """<!DOCTYPE html>
 
       <footer class="site-footer">
         Abrí cada evento (tocá la fila ▾) para ver mapa, ruta, costos y qué llevar.
-        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca y hoteles) solo aparece en el total en COP.
+        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca, Ryanair y hoteles) solo aparece en el total en COP.
       </footer>
     </main>
     <script
