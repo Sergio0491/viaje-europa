@@ -42,13 +42,6 @@
         "linkLabel": "Ver Trenitalia"
       },
       {
-        "when": "Ya mismo",
-        "title": "Vuelo Florencia → Barcelona (jueves 1 de abril)",
-        "detail": "Confirmar qué vuelos directos salen ese jueves. Comparar equipaje incluido.",
-        "href": "https://www.vueling.com/",
-        "linkLabel": "Ver Vueling"
-      },
-      {
         "when": "Apenas abra la venta",
         "title": "Entradas FC Barcelona vs Sevilla (Camp Nou, domingo 4 abr 2027)",
         "detail": "Partido de La Liga en el Camp Nou. Horario y precio por anunciar. Comprar las tres entradas juntas.",
@@ -2890,14 +2883,14 @@
       "dayIndex": 11,
       "dayLabel": "Día 11",
       "weekday": "jueves",
-      "title": "Vuelo directo a Barcelona",
+      "title": "Última mañana en Florencia y vuelo a Barcelona",
       "city": "Florencia → Barcelona",
-      "summary": "Check-out en Florencia y vuelo directo a Barcelona. Llegada a la casa de la hija de doña Bernarda por la tarde.",
+      "summary": "Mañana tranquila en el centro de Florencia, vuelo directo por la tarde y llegada a la casa de la hija de doña Bernarda por la noche.",
       "mapCenter": {
-        "name": "Aeropuerto El Prat (BCN)",
-        "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
-        "lat": 41.2974,
-        "lng": 2.0833
+        "name": "Hotel Canada (Florencia)",
+        "query": "Borgo San Lorenzo 14, 50123 Firenze",
+        "lat": 43.7738,
+        "lng": 11.2547
       },
       "hotel": {
         "name": "Casa de la hija de doña Bernarda",
@@ -2908,15 +2901,174 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-04-01-00",
-          "start": "10:00",
-          "end": "11:00",
+          "start": "09:30",
+          "end": "10:00",
           "inferred": true,
-          "title": "Check-out y traslado al aeropuerto de Florencia",
+          "title": "Check-out del Hotel Canada y maletas",
+          "category": "hotel",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [
+            {
+              "code": "MALETAS_FLORENCIA",
+              "severity": "medium",
+              "message": "Una reseña de 2016 dice que el Hotel Canada no guarda maletas después de las 13:00 el día de salida. Preguntar antes de viajar."
+            }
+          ],
+          "description": "Dejar las maletas guardadas en el hotel hasta las 15:00. Si no pueden guardarlas hasta esa hora, usar un depósito de equipaje; hay uno en la estación Santa Maria Novella.",
+          "from": null,
+          "to": {
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Check-out hasta las 10:00, según portales de reservas.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": "../img/lugares/san_lorenzo.jpg",
+          "imageCredit": "Foto: Zairon · CC BY 4.0 · Wikimedia Commons",
+          "id": "2027-04-01-01",
+          "start": "10:15",
+          "end": "12:45",
+          "inferred": true,
+          "title": "Mañana libre: Santa Croce o Mercado Central",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Paseo sin afán y últimas compras. El Mercado Central está al lado del hotel; Santa Croce queda a unos 15 min a pie.",
+          "from": null,
+          "to": {
+            "name": "Piazza San Lorenzo (Florencia)",
+            "query": "Piazza San Lorenzo, Firenze",
+            "lat": 43.7735,
+            "lng": 11.254
+          },
+          "travel": {
+            "mode": "walk",
+            "durationMin": 4,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "walk_in",
+          "bookingDetail": "Sin reserva. La basílica de Santa Croce cobra entrada.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": "../img/lugares/san_lorenzo.jpg",
+          "imageCredit": "Foto: Zairon · CC BY 4.0 · Wikimedia Commons",
+          "id": "2027-04-01-02",
+          "start": "12:45",
+          "end": "14:45",
+          "inferred": true,
+          "title": "Almuerzo en el centro",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Almorzar con calma cerca del hotel y volver por las maletas.",
+          "from": null,
+          "to": {
+            "name": "Piazza San Lorenzo (Florencia)",
+            "query": "Piazza San Lorenzo, Firenze",
+            "lat": 43.7735,
+            "lng": 11.254
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": null,
+          "imageCredit": null,
+          "id": "2027-04-01-03",
+          "start": "15:00",
+          "end": "15:40",
+          "inferred": true,
+          "title": "Traslado al aeropuerto de Florencia",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Check-out hasta las 10:00 en el Hotel Canada y traslado al aeropuerto con casi 2 h de margen antes del vuelo.",
+          "description": "Pedir el taxi con tiempo. Llegar al aeropuerto unas 2 h antes del vuelo.",
           "from": {
             "name": "Hotel Canada (Florencia)",
             "query": "Borgo San Lorenzo 14, 50123 Firenze",
@@ -2963,22 +3115,22 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-04-01-01",
-          "start": "12:50",
-          "end": "14:40",
-          "inferred": true,
-          "title": "Vuelo directo Vueling: Florencia → Barcelona",
+          "id": "2027-04-01-04",
+          "start": "17:50",
+          "end": "19:45",
+          "inferred": false,
+          "title": "Vuelo Vueling VY6079: Florencia → Barcelona",
           "category": "vuelo",
           "track": "all",
           "endOfDay": false,
           "flags": [
             {
-              "code": "VUELO_SIN_COMPRAR",
-              "severity": "high",
-              "message": "Vuelo sin comprar. Confirmar qué vuelos directos hay el jueves 1 de abril y ajustar las horas del día."
+              "code": "EQUIPAJE_VUELING",
+              "severity": "medium",
+              "message": "Confirmar qué maletas incluye la tarifa de Vueling y volver a revisar la hora unos días antes del viaje."
             }
           ],
-          "description": "El horario de 12:50 a 14:40 es el del VY6075 que se había tomado para el viernes 2 de abril; falta confirmar que opere el jueves 1. Los jueves de enero solo aparecen vuelos directos a las 08:15 y a las 22:05. Verificar en la web de Vueling antes de comprar. Los tres deben viajar en el mismo vuelo.",
+          "description": "Sale a las 17:50 y llega a las 19:45. Hacer el check-in por internet y revisar qué equipaje incluye la tarifa.",
           "from": {
             "name": "Aeropuerto de Florencia Peretola (FLR)",
             "query": "Aeropuerto Firenze Peretola",
@@ -2993,9 +3145,9 @@
           },
           "travel": {
             "mode": "flight",
-            "durationMin": 110,
-            "notes": "Vuelo directo de unas 1 h 50 min. Horario de referencia, por verificar con Vueling.",
-            "inferred": true
+            "durationMin": 115,
+            "notes": "Vuelo directo de Vueling, 1 h 55 min.",
+            "inferred": false
           },
           "participants": [
             {
@@ -3014,27 +3166,34 @@
               "going": true
             }
           ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Vueling, directo Florencia–Barcelona, jueves 1 de abril, para los tres.",
-          "costs": [],
+          "bookingStatus": "ready",
+          "bookingDetail": "Comprado. Total para los tres: 1.196.478 COP. Falta anotar el equipaje incluido.",
+          "costs": [
+            {
+              "item": "Vuelo Vueling VY6079 (parte por persona de 1.196.478 COP)",
+              "amount": 398826,
+              "currency": "COP",
+              "perPerson": true
+            }
+          ],
           "reservation": "",
           "bring": [],
           "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+          "source": "Vuelo y horario indicados por la familia (27 dic 2026)"
         },
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-04-01-02",
-          "start": "15:00",
-          "end": "15:45",
+          "id": "2027-04-01-05",
+          "start": "20:15",
+          "end": "21:00",
           "inferred": true,
           "title": "Llegada a Barcelona y traslado a casa de la hija",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Recoger maletas y tomar taxi a la casa de la hija. Confirmar la dirección exacta antes de viajar.",
+          "description": "Recoger maletas y tomar taxi a la casa de la hija. Avisar en casa que llegan a cenar hacia las 21:00.",
           "from": {
             "name": "Aeropuerto El Prat (BCN)",
             "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
@@ -3086,19 +3245,20 @@
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
         }
       ],
-      "foodBudgetEUR": 20,
+      "foodBudgetEUR": 30,
       "dayFlags": [],
       "dayEssentials": {
         "bring": [
           "Pasaportes",
-          "E-tickets del vuelo a Barcelona"
+          "Tarjetas de embarque de Vueling",
+          "Calzado cómodo"
         ],
         "avoid": [
-          "Llegar al aeropuerto sobre la hora del vuelo"
+          "Alejarse del centro después de almorzar: el taxi sale a las 15:00"
         ]
       },
-      "perPersonTotalEUR": 20,
-      "perPersonTotalCOP": 75240
+      "perPersonTotalEUR": 30,
+      "perPersonTotalCOP": 511686
     },
     {
       "date": "2027-04-02",
