@@ -55,7 +55,8 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 ## Pendientes antes de viajar
 
 - Dirección exacta de la casa de la hija de doña Bernarda en Barcelona.
-- Comprar vuelo Barcelona → Roma (25 mar, por la mañana), tren Roma → Florencia (29 mar, por la tarde) y vuelo directo Florencia → Barcelona (1 abr).
+- Confirmar compra, hora y precio del vuelo Barcelona → Roma (Ryanair FR6341, 25 mar).
+- Comprar tren Roma → Florencia (29 mar, por la tarde) y vuelo directo Florencia → Barcelona (1 abr).
 - Confirmar con los hoteles (Viale Giulio Cesare Guest House y Hotel Canada) horarios, maletas y ascensor.
 - Pedir los boletos gratuitos de la Pasión del Señor y la Vigilia Pascual, y revisar si la Misa de Pascua pide boleto en 2027.
 - Confirmar horarios de Semana Santa 2027 cuando el Vaticano los publique.

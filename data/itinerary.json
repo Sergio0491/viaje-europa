@@ -43,8 +43,8 @@
       },
       {
         "when": "Ya mismo",
-        "title": "Vuelos internos: Barcelona → Roma y Florencia → Barcelona",
-        "detail": "Vuelo directo BCN–FCO el jueves 25 de marzo por la mañana (Vueling o ITA) y vuelo Florencia–Barcelona el jueves 1 de abril (confirmar que sea directo). Comparar equipaje incluido.",
+        "title": "Vuelos internos: Barcelona → Roma (FR6341) y Florencia → Barcelona",
+        "detail": "Ryanair FR6341 el jueves 25 de marzo (confirmar compra y hora) y vuelo Florencia–Barcelona el jueves 1 de abril (confirmar que sea directo). Comparar equipaje incluido.",
         "href": "https://www.vueling.com/",
         "linkLabel": "Ver Vueling"
       },
@@ -617,7 +617,7 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Son 7 noches: 4 en Roma y 3 en Florencia. Lo que no se necesite puede quedarse en la casa. Revisar el equipaje incluido en el vuelo y acostarse temprano: el vuelo ideal sale por la mañana.",
+          "description": "Son 7 noches: 4 en Roma y 3 en Florencia. Lo que no se necesite puede quedarse en la casa. Revisar el equipaje incluido en el vuelo de Ryanair: suele ser menor que en Avianca.",
           "from": null,
           "to": {
             "name": "Casa de la hija de doña Bernarda",
@@ -676,14 +676,14 @@
       "dayIndex": 4,
       "dayLabel": "Día 4",
       "weekday": "jueves",
-      "title": "Jueves Santo: vuelo a Roma y Fontana de Trevi",
+      "title": "Jueves Santo: vuelo a Roma",
       "city": "Barcelona → Roma",
-      "summary": "Vuelo de la mañana a Roma, descanso en el hotel y paseo por la Fontana de Trevi, el Panteón y Piazza Navona.",
+      "summary": "Mañana en Barcelona, vuelo de Ryanair por la tarde y llegada al hotel de Roma por la noche.",
       "mapCenter": {
-        "name": "Fontana di Trevi",
-        "query": "Fontana di Trevi, Roma",
-        "lat": 41.9009,
-        "lng": 12.4833
+        "name": "Viale Giulio Cesare Guest House (Roma)",
+        "query": "Viale Giulio Cesare 183, 00192 Roma",
+        "lat": 41.9092,
+        "lng": 12.4577
       },
       "hotel": {
         "name": "Viale Giulio Cesare Guest House",
@@ -694,15 +694,66 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-25-00",
-          "start": "07:15",
-          "end": "08:00",
+          "start": "09:00",
+          "end": "14:30",
+          "inferred": true,
+          "title": "Mañana libre y almuerzo en casa",
+          "category": "libre",
+          "track": "all",
+          "endOfDay": false,
+          "flags": [],
+          "description": "Mañana tranquila en familia y últimas cosas de la maleta. Tener listas las tarjetas de embarque de Ryanair.",
+          "from": null,
+          "to": {
+            "name": "Casa de la hija de doña Bernarda",
+            "query": "Barcelona centro (dirección por confirmar)",
+            "lat": 41.3874,
+            "lng": 2.1686
+          },
+          "travel": {
+            "mode": "none",
+            "durationMin": 0,
+            "notes": "",
+            "inferred": true
+          },
+          "participants": [
+            {
+              "id": "oscar",
+              "name": "Oscar Arley Franco Garzón",
+              "going": true
+            },
+            {
+              "id": "veronica",
+              "name": "Verónica Andrea Gil Silva",
+              "going": true
+            },
+            {
+              "id": "bernarda",
+              "name": "Bernarda de Jesús Garzón de Franco",
+              "going": true
+            }
+          ],
+          "bookingStatus": "na",
+          "bookingDetail": "Sin reserva.",
+          "costs": [],
+          "reservation": "",
+          "bring": [],
+          "dontBring": [],
+          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+        },
+        {
+          "image": null,
+          "imageCredit": null,
+          "id": "2027-03-25-01",
+          "start": "15:00",
+          "end": "15:45",
           "inferred": true,
           "title": "Traslado a El Prat",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Llevar las maletas de los tres. Dejar el taxi pedido desde la noche anterior. La hora depende del vuelo que se compre.",
+          "description": "Pedir que los dejen en la Terminal 2, de donde sale Ryanair. La hora cambia si cambia la del vuelo.",
           "from": {
             "name": "Casa de la hija de doña Bernarda",
             "query": "Barcelona centro (dirección por confirmar)",
@@ -749,22 +800,22 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-25-01",
-          "start": "10:00",
-          "end": "12:00",
+          "id": "2027-03-25-02",
+          "start": "18:00",
+          "end": "19:55",
           "inferred": true,
-          "title": "Vuelo Barcelona → Roma (Fiumicino)",
+          "title": "Vuelo Ryanair FR6341: Barcelona → Roma (Fiumicino)",
           "category": "vuelo",
           "track": "all",
           "endOfDay": false,
           "flags": [
             {
-              "code": "VUELO_SIN_COMPRAR",
+              "code": "VUELO_HORA_POR_CONFIRMAR",
               "severity": "high",
-              "message": "Vuelo Barcelona → Roma del 25 de marzo sin comprar. El horario es el deseado: ajustar el día cuando se compre."
+              "message": "Confirmar la hora del FR6341 para el 25 de marzo en la reserva de Ryanair. Todo el día depende de ella."
             }
           ],
-          "description": "Horario deseado, no confirmado: buscar un vuelo que llegue antes de las 13:00 para aprovechar la tarde. Es Jueves Santo y los precios suben. Desde Fiumicino, el tren Leonardo Express llega a Termini en unos 32 min; desde ahí, la línea A del metro va directo a Ottaviano, la estación del hotel.",
+          "description": "Horario por confirmar: 18:00 a 19:55 es el que publica FlightMapper para los jueves desde el 29 de octubre de 2026, y este vuelo cambia de hora según el día. Revisar qué equipaje incluye la tarifa y hacer el check-in por internet: Ryanair cobra por hacerlo en el aeropuerto.",
           "from": {
             "name": "Aeropuerto El Prat (BCN)",
             "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
@@ -779,8 +830,8 @@
           },
           "travel": {
             "mode": "flight",
-            "durationMin": 120,
-            "notes": "Vuelo directo de unas 2 h (Vueling o ITA, por confirmar).",
+            "durationMin": 115,
+            "notes": "Vuelo directo de Ryanair, 1 h 55 min. Sale de la Terminal 2 de El Prat y llega a la Terminal 1 de Fiumicino.",
             "inferred": true
           },
           "participants": [
@@ -801,19 +852,19 @@
             }
           ],
           "bookingStatus": "needs_reservation",
-          "bookingDetail": "Por comprar. Vuelo directo BCN–FCO para los tres, por la mañana. Precio por cotizar.",
+          "bookingDetail": "Vuelo elegido: Ryanair FR6341. Falta confirmar la compra, la hora y el precio.",
           "costs": [],
           "reservation": "",
           "bring": [],
           "dontBring": [],
-          "source": "Plan del viaje Europa 2027 (2 dic 2026)"
+          "source": "FR6341 indicado por la familia; horario de FlightMapper (consultado el 27 dic 2026)"
         },
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-25-02",
-          "start": "12:45",
-          "end": "14:00",
+          "id": "2027-03-25-03",
+          "start": "20:30",
+          "end": "21:45",
           "inferred": true,
           "title": "Traslado al hotel en Roma",
           "category": "traslado",
@@ -867,22 +918,22 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-25-03",
-          "start": "14:00",
-          "end": "16:30",
+          "id": "2027-03-25-04",
+          "start": "21:45",
+          "end": "22:30",
           "inferred": true,
-          "title": "Check-in en Viale Giulio Cesare Guest House, almuerzo y descanso",
+          "title": "Check-in en Viale Giulio Cesare Guest House y cena ligera",
           "category": "hotel",
           "track": "all",
           "endOfDay": false,
           "flags": [
             {
               "code": "HOTEL_CONFIRMAR",
-              "severity": "low",
-              "message": "Confirmar con el hotel la entrada de noche y que guarden las maletas el lunes 29."
+              "severity": "medium",
+              "message": "Avisar al hotel la llegada de noche del jueves. Confirmar también la entrada de noche y que guarden las maletas el lunes 29."
             }
           ],
-          "description": "Viale Giulio Cesare 183, piso 4, barrio Prati. Check-in de 14:00 a 23:59 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Hay ascensor, aunque una reseña dice que queda un tramo de escaleras. Preguntar cómo se entra de noche: el viernes y el sábado se vuelve cerca de la medianoche.",
+          "description": "Viale Giulio Cesare 183, piso 4, barrio Prati. Check-in de 14:00 a 23:59 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Hay ascensor, aunque una reseña dice que queda un tramo de escaleras. Avisar al hotel que llegan hacia las 21:45. Preguntar cómo se entra de noche: el viernes y el sábado se vuelve cerca de la medianoche.",
           "from": null,
           "to": {
             "name": "Viale Giulio Cesare Guest House (Roma)",
@@ -927,20 +978,55 @@
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        },
+        }
+      ],
+      "foodBudgetEUR": 30,
+      "dayFlags": [],
+      "dayEssentials": {
+        "bring": [
+          "Documentos de los tres",
+          "Tarjetas de embarque de Ryanair",
+          "Algo de comer para el viaje"
+        ],
+        "avoid": [
+          "Dejar el check-in para el aeropuerto: Ryanair lo cobra"
+        ]
+      },
+      "perPersonTotalEUR": 30,
+      "perPersonTotalCOP": 921498
+    },
+    {
+      "date": "2027-03-26",
+      "dayIndex": 5,
+      "dayLabel": "Día 5",
+      "weekday": "viernes",
+      "title": "Viernes Santo: Fontana de Trevi, Pasión y Vía Crucis",
+      "city": "Roma",
+      "summary": "Fontana de Trevi por la mañana, celebración de la Pasión en San Pedro a las 17:00 y Vía Crucis con el Papa en el Coliseo a las 21:15.",
+      "mapCenter": {
+        "name": "Coliseo",
+        "query": "Coliseo, Roma",
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "hotel": {
+        "name": "Viale Giulio Cesare Guest House",
+        "group": "Roma (Prati)"
+      },
+      "events": [
         {
           "image": "../img/lugares/trevi.jpg",
           "imageCredit": "Foto: NikonZ7II · CC BY-SA 4.0 · Wikimedia Commons",
-          "id": "2027-03-25-04",
-          "start": "17:00",
-          "end": "19:30",
+          "id": "2027-03-26-00",
+          "start": "10:00",
+          "end": "12:30",
           "inferred": true,
           "title": "Fontana de Trevi, Panteón y Piazza Navona",
           "category": "libre",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Paseo por el centro empezando en la Fontana de Trevi, con descanso en cada parada. Llevar monedas para la fuente. Alternativa: el Papa celebra la Misa de la Cena del Señor (en 2026 fue a las 17:30 en San Juan de Letrán); pide boleto gratuito y ese día hay que llegar con mucho margen.",
+          "description": "Paseo por el centro empezando en la Fontana de Trevi, con descanso en cada parada. Llevar monedas para la fuente. Volver al hotel en taxi para descansar: la tarde y la noche son largas.",
           "from": null,
           "to": {
             "name": "Fontana di Trevi",
@@ -978,50 +1064,15 @@
           "bring": [],
           "dontBring": [],
           "source": "Plan del viaje Europa 2027 (2 dic 2026)"
-        }
-      ],
-      "foodBudgetEUR": 30,
-      "dayFlags": [],
-      "dayEssentials": {
-        "bring": [
-          "Documentos de los tres",
-          "Calzado cómodo",
-          "Monedas para la fuente"
-        ],
-        "avoid": [
-          "Comprar un vuelo de la tarde: se pierde el paseo por Trevi"
-        ]
-      },
-      "perPersonTotalEUR": 30,
-      "perPersonTotalCOP": 921498
-    },
-    {
-      "date": "2027-03-26",
-      "dayIndex": 5,
-      "dayLabel": "Día 5",
-      "weekday": "viernes",
-      "title": "Viernes Santo: Pasión del Señor y Vía Crucis",
-      "city": "Roma",
-      "summary": "Mañana de descanso, celebración de la Pasión en San Pedro a las 17:00 y Vía Crucis con el Papa en el Coliseo a las 21:15.",
-      "mapCenter": {
-        "name": "Coliseo",
-        "query": "Coliseo, Roma",
-        "lat": 41.8902,
-        "lng": 12.4922
-      },
-      "hotel": {
-        "name": "Viale Giulio Cesare Guest House",
-        "group": "Roma (Prati)"
-      },
-      "events": [
+        },
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-26-00",
-          "start": "09:30",
-          "end": "14:30",
+          "id": "2027-03-26-01",
+          "start": "13:00",
+          "end": "15:00",
           "inferred": true,
-          "title": "Mañana libre y almuerzo en Prati",
+          "title": "Almuerzo y descanso en Prati",
           "category": "libre",
           "track": "all",
           "endOfDay": false,
@@ -1068,7 +1119,7 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-26-01",
+          "id": "2027-03-26-02",
           "start": "15:30",
           "end": "16:45",
           "inferred": true,
@@ -1124,7 +1175,7 @@
         {
           "image": "../img/lugares/san_pedro_basi.jpg",
           "imageCredit": "Foto: Alvesgaspar · CC BY-SA 4.0 · Wikimedia Commons",
-          "id": "2027-03-26-02",
+          "id": "2027-03-26-03",
           "start": "17:00",
           "end": "18:30",
           "inferred": true,
@@ -1181,7 +1232,7 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-26-03",
+          "id": "2027-03-26-04",
           "start": "18:45",
           "end": "20:15",
           "inferred": true,
@@ -1243,7 +1294,7 @@
         {
           "image": "../img/lugares/coliseo.jpg",
           "imageCredit": "Foto: FeaturedPics · CC BY-SA 4.0 · Wikimedia Commons",
-          "id": "2027-03-26-04",
+          "id": "2027-03-26-05",
           "start": "21:15",
           "end": "22:30",
           "inferred": true,
@@ -1300,7 +1351,7 @@
         {
           "image": null,
           "imageCredit": null,
-          "id": "2027-03-26-05",
+          "id": "2027-03-26-06",
           "start": "22:45",
           "end": "23:30",
           "inferred": true,
@@ -1360,6 +1411,7 @@
         "bring": [
           "Abrigo para la noche",
           "Agua y algo de comer",
+          "Monedas para la fuente",
           "Calzado cómodo",
           "Ropa para iglesia (hombros y rodillas cubiertos)"
         ],
