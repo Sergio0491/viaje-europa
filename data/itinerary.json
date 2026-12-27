@@ -29,13 +29,6 @@
     "bookingLadder": [
       {
         "when": "Ya mismo",
-        "title": "Hotel de Roma para Semana Santa (25 al 29 de marzo)",
-        "detail": "Son 4 noches, con alta demanda en Pascua. Elegir una de las 3 opciones y confirmar que la habitación sea triple y con cancelación gratuita.",
-        "href": "https://www.booking.com/",
-        "linkLabel": "Buscar en Booking"
-      },
-      {
-        "when": "Ya mismo",
         "title": "Boletos gratuitos para las celebraciones del Papa",
         "detail": "Piden boleto la Pasión del Señor (26 mar) y la Vigilia Pascual (27 mar), y el cupo es limitado. Revisar también la Misa de Pascua (28 mar): en 2026 no pidió boleto. Registrarse en la Prefectura de la Casa Pontificia y pedir cada boleto cuando el evento aparezca en su calendario.",
         "href": "https://eventi.pontificalisdomus.va/?lang=en-us",
@@ -693,8 +686,8 @@
         "lng": 12.4833
       },
       "hotel": {
-        "name": "Roma: hotel por elegir (3 opciones)",
-        "group": "Roma (Borgo / Prati)"
+        "name": "Viale Giulio Cesare Guest House",
+        "group": "Roma (Prati)"
       },
       "events": [
         {
@@ -771,7 +764,7 @@
               "message": "Vuelo Barcelona → Roma del 25 de marzo sin comprar. El horario es el deseado: ajustar el día cuando se compre."
             }
           ],
-          "description": "Horario deseado, no confirmado: buscar un vuelo que llegue antes de las 13:00 para aprovechar la tarde. Es Jueves Santo y los precios suben. Desde Fiumicino, el tren Leonardo Express llega a Termini en unos 32 min; el taxi a Borgo cuesta una tarifa fija de aprox. 50 €.",
+          "description": "Horario deseado, no confirmado: buscar un vuelo que llegue antes de las 13:00 para aprovechar la tarde. Es Jueves Santo y los precios suben. Desde Fiumicino, el tren Leonardo Express llega a Termini en unos 32 min; desde ahí, la línea A del metro va directo a Ottaviano, la estación del hotel.",
           "from": {
             "name": "Aeropuerto El Prat (BCN)",
             "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
@@ -827,7 +820,7 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Llegar al hotel de Borgo o Prati y dejar las maletas. Si la habitación no está lista, pedir que las guarden.",
+          "description": "El hotel está en Viale Giulio Cesare 183, piso 4, a unos 5 min a pie del metro Ottaviano.",
           "from": {
             "name": "Aeropuerto Fiumicino (FCO)",
             "query": "Aeropuerto Leonardo da Vinci Fiumicino",
@@ -835,15 +828,15 @@
             "lng": 12.2389
           },
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "taxi",
             "durationMin": 50,
-            "notes": "Taxi de tarifa fija aprox. 50 € (o Leonardo Express a Termini y luego metro).",
+            "notes": "Taxi oficial o Leonardo Express a Termini y metro línea A hasta Ottaviano. La tarifa fija (55 € por carro) es para dentro de las Murallas Aurelianas: preguntar antes de subir cuánto cobran hasta Prati.",
             "inferred": true
           },
           "participants": [
@@ -878,24 +871,24 @@
           "start": "14:00",
           "end": "16:30",
           "inferred": true,
-          "title": "Check-in en hotel de Roma (elegir 1 de 3 opciones), almuerzo y descanso",
+          "title": "Check-in en Viale Giulio Cesare Guest House, almuerzo y descanso",
           "category": "hotel",
           "track": "all",
           "endOfDay": false,
           "flags": [
             {
-              "code": "HOTEL_SIN_RESERVA",
-              "severity": "high",
-              "message": "Hotel de Roma sin reservar. Es la reserva más urgente por la alta demanda de Semana Santa."
+              "code": "HOTEL_CONFIRMAR",
+              "severity": "low",
+              "message": "Confirmar con el hotel la entrada de noche y que guarden las maletas el lunes 29."
             }
           ],
-          "description": "Opción 1: Pensión BoRooms (Borgo Pio 203), desde unos 77 € por noche; habitación estándar para 3, 17 m², con cocina, a unos 600 m de San Pedro. Opción 2: Borgo Pio 91, desde unos 87 € por noche; apartamento a pocos pasos de la plaza (confirmar que la capacidad sea para 3). Opción 3: Trianon Borgo Pio Aparthotel (Piazza delle Vaschette 13), desde unos 190 € por noche; apartamentos con cocina y desayuno en la terraza con vista a la cúpula. Precios de noviembre y diciembre de 2026 para otras fechas: en Semana Santa suben. Confirmar cancelación gratuita.",
+          "description": "Viale Giulio Cesare 183, piso 4, barrio Prati. Check-in de 14:00 a 23:59 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Hay ascensor, aunque una reseña dice que queda un tramo de escaleras. Preguntar cómo se entra de noche: el viernes y el sábado se vuelve cerca de la medianoche.",
           "from": null,
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "none",
@@ -920,9 +913,16 @@
               "going": true
             }
           ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar del jueves 25 al lunes 29 de marzo (4 noches). Habitación triple para 3 personas.",
-          "costs": [],
+          "bookingStatus": "ready",
+          "bookingDetail": "Reservado del jueves 25 al lunes 29 de marzo (4 noches). Total para los tres: 2.425.914 COP.",
+          "costs": [
+            {
+              "item": "Hotel en Roma, 4 noches (parte por persona de 2.425.914 COP)",
+              "amount": 808638,
+              "currency": "COP",
+              "perPerson": true
+            }
+          ],
           "reservation": "",
           "bring": [],
           "dontBring": [],
@@ -951,7 +951,7 @@
           "travel": {
             "mode": "taxi",
             "durationMin": 15,
-            "notes": "Taxi desde Borgo hasta Trevi, unos 15 min. Entre las tres paradas se va a pie, unos 2 km en total.",
+            "notes": "Taxi desde el hotel hasta Trevi, unos 15 min; también hay metro línea A de Ottaviano a Barberini y unos 8 min a pie. Entre las tres paradas se va a pie, unos 2 km en total.",
             "inferred": true
           },
           "participants": [
@@ -993,7 +993,7 @@
         ]
       },
       "perPersonTotalEUR": 30,
-      "perPersonTotalCOP": 112860
+      "perPersonTotalCOP": 921498
     },
     {
       "date": "2027-03-26",
@@ -1010,8 +1010,8 @@
         "lng": 12.4922
       },
       "hotel": {
-        "name": "Roma: hotel por elegir (3 opciones)",
-        "group": "Roma (Borgo / Prati)"
+        "name": "Viale Giulio Cesare Guest House",
+        "group": "Roma (Prati)"
       },
       "events": [
         {
@@ -1021,7 +1021,7 @@
           "start": "09:30",
           "end": "14:30",
           "inferred": true,
-          "title": "Mañana libre y almuerzo en Borgo",
+          "title": "Mañana libre y almuerzo en Prati",
           "category": "libre",
           "track": "all",
           "endOfDay": false,
@@ -1029,10 +1029,10 @@
           "description": "Descansar y almorzar con calma: el día termina cerca de la medianoche. El Coliseo no va hoy porque en Viernes Santo cierra temprano (en 2026, a las 13:00).",
           "from": null,
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "none",
@@ -1079,10 +1079,10 @@
           "flags": [],
           "description": "Llegar con 1 h 30 min de anticipación: la basílica se llena y los controles toman tiempo.",
           "from": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "to": {
             "name": "Basílica de San Pedro",
@@ -1092,7 +1092,7 @@
           },
           "travel": {
             "mode": "walk",
-            "durationMin": 12,
+            "durationMin": 18,
             "notes": "",
             "inferred": true
           },
@@ -1317,15 +1317,15 @@
             "lng": 12.4922
           },
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "taxi",
             "durationMin": 30,
-            "notes": "Caminar hasta fuera de la zona cerrada y tomar taxi, o metro desde Cavour con cambio en Termini.",
+            "notes": "Metro desde Cavour con cambio en Termini hasta Ottaviano, si sigue abierto a esa hora; si no, caminar hasta fuera de la zona cerrada y tomar taxi.",
             "inferred": true
           },
           "participants": [
@@ -1386,8 +1386,8 @@
         "lng": 12.4922
       },
       "hotel": {
-        "name": "Roma: hotel por elegir (3 opciones)",
-        "group": "Roma (Borgo / Prati)"
+        "name": "Viale Giulio Cesare Guest House",
+        "group": "Roma (Prati)"
       },
       "events": [
         {
@@ -1404,10 +1404,10 @@
           "flags": [],
           "description": "Llegar 15 min antes del tour.",
           "from": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "to": {
             "name": "Coliseo",
@@ -1418,7 +1418,7 @@
           "travel": {
             "mode": "metro",
             "durationMin": 35,
-            "notes": "Metro línea A hasta Termini y línea B hasta Colosseo, unos 35 min con la caminata.",
+            "notes": "Metro línea A desde Ottaviano hasta Termini y línea B hasta Colosseo, unos 35 min con la caminata.",
             "inferred": true
           },
           "participants": [
@@ -1523,10 +1523,10 @@
           "description": "Descansar antes de la vigilia. Si no hay boletos para la vigilia, la tarde queda para el free tour de Roma en español que sale de la Plaza de España (reserva gratuita en Civitatis; confirmar horario).",
           "from": null,
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "none",
@@ -1653,8 +1653,8 @@
         "lng": 12.4539
       },
       "hotel": {
-        "name": "Roma: hotel por elegir (3 opciones)",
-        "group": "Roma (Borgo / Prati)"
+        "name": "Viale Giulio Cesare Guest House",
+        "group": "Roma (Prati)"
       },
       "events": [
         {
@@ -1669,12 +1669,12 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "A pie desde Borgo. Hay mucha gente y controles de seguridad.",
+          "description": "A pie desde el hotel, unos 15 min. Hay mucha gente y controles de seguridad.",
           "from": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "to": {
             "name": "Plaza de San Pedro",
@@ -1684,7 +1684,7 @@
           },
           "travel": {
             "mode": "walk",
-            "durationMin": 12,
+            "durationMin": 15,
             "notes": "",
             "inferred": true
           },
@@ -1828,7 +1828,7 @@
           "start": "13:30",
           "end": "15:00",
           "inferred": true,
-          "title": "Almuerzo y descanso en Borgo",
+          "title": "Almuerzo y descanso en Prati",
           "category": "libre",
           "track": "all",
           "endOfDay": false,
@@ -1903,29 +1903,29 @@
         "lng": 12.4539
       },
       "hotel": {
-        "name": "Florencia: hotel por elegir (3 opciones)",
-        "group": "Florencia (Santa Maria Novella)"
+        "name": "Hotel Canada",
+        "group": "Florencia (San Lorenzo)"
       },
       "events": [
         {
           "image": null,
           "imageCredit": null,
           "id": "2027-03-29-00",
-          "start": "10:00",
-          "end": "11:00",
+          "start": "09:30",
+          "end": "10:00",
           "inferred": true,
           "title": "Check-out y maletas guardadas en el hotel",
           "category": "hotel",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Dejar las maletas en la recepción: en la plaza no se puede entrar con equipaje grande. Preguntar al reservar si el hotel las guarda, sobre todo si es un apartamento.",
+          "description": "El check-out es hasta las 10:00. Dejar las maletas en la recepción: en la plaza no se puede entrar con equipaje grande. Según portales de reservas el hotel las guarda; confirmarlo, y a qué hora se pueden recoger.",
           "from": null,
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "none",
@@ -1980,7 +1980,7 @@
           },
           "travel": {
             "mode": "walk",
-            "durationMin": 12,
+            "durationMin": 15,
             "notes": "",
             "inferred": true
           },
@@ -2016,7 +2016,7 @@
           "start": "12:45",
           "end": "14:15",
           "inferred": true,
-          "title": "Almuerzo en Borgo y recoger maletas",
+          "title": "Almuerzo en Prati y recoger maletas",
           "category": "libre",
           "track": "all",
           "endOfDay": false,
@@ -2024,10 +2024,10 @@
           "description": "Es festivo en Italia: conviene reservar el almuerzo.",
           "from": null,
           "to": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "travel": {
             "mode": "none",
@@ -2074,10 +2074,10 @@
           "flags": [],
           "description": "Llegar a Termini con 30 min de anticipación.",
           "from": {
-            "name": "Hotel en Roma (Borgo/Prati, por elegir)",
-            "query": "Borgo Pio, Roma",
-            "lat": 41.9028,
-            "lng": 12.4585
+            "name": "Viale Giulio Cesare Guest House (Roma)",
+            "query": "Viale Giulio Cesare 183, 00192 Roma",
+            "lat": 41.9092,
+            "lng": 12.4577
           },
           "to": {
             "name": "Estación Roma Termini",
@@ -2088,7 +2088,7 @@
           "travel": {
             "mode": "taxi",
             "durationMin": 25,
-            "notes": "Taxi con las maletas, unos 25 min. También hay metro línea A.",
+            "notes": "Taxi con las maletas, unos 25 min. También hay metro línea A directo desde Ottaviano.",
             "inferred": true
           },
           "participants": [
@@ -2185,29 +2185,34 @@
           "start": "17:45",
           "end": "18:15",
           "inferred": true,
-          "title": "Check-in en hotel de Florencia (elegir 1 de 3)",
+          "title": "Check-in en Hotel Canada (Florencia)",
           "category": "hotel",
           "track": "all",
           "endOfDay": false,
           "flags": [
             {
-              "code": "HOTEL_SIN_RESERVA",
-              "severity": "high",
-              "message": "Hotel de Florencia sin reservar."
+              "code": "HOTEL_SIN_ASCENSOR",
+              "severity": "medium",
+              "message": "Reseñas de 2016 dicen que el Hotel Canada no tiene ascensor y sí varios tramos de escaleras. Confirmarlo y pedir ayuda con las maletas para doña Bernarda."
             }
           ],
-          "description": "Opción 1: Hotel Fiorita (Via Fiume 20), triple de 19 m² desde unos 103 € por noche, desayuno incluido, a 2 min a pie de la estación. Opción 2: Hotel Rosso 23 (Piazza Santa Maria Novella 21), triple desde unos 90 a 135 US$ en diciembre, a 5 min de la estación. Opción 3: Hotel Santa Maria Novella (Piazza Santa Maria Novella 1), triple superior desde unos 171 US$ por noche con impuestos, a 6 min a pie de la catedral.",
-          "from": null,
+          "description": "Borgo San Lorenzo 14, a unos 250 m de la Catedral. Check-in de 13:00 a 21:00 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Si el tren se atrasa, avisar: después de las 21:00 no reciben.",
+          "from": {
+            "name": "Estación Firenze Santa Maria Novella",
+            "query": "Stazione Firenze Santa Maria Novella",
+            "lat": 43.7762,
+            "lng": 11.2483
+          },
           "to": {
-            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
-            "query": "Santa Maria Novella, Firenze",
-            "lat": 43.7752,
-            "lng": 11.247
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
           },
           "travel": {
-            "mode": "none",
-            "durationMin": 0,
-            "notes": "",
+            "mode": "walk",
+            "durationMin": 10,
+            "notes": "A pie desde la estación, unos 600 m. Con maletas y cansancio, mejor taxi.",
             "inferred": true
           },
           "participants": [
@@ -2227,9 +2232,16 @@
               "going": true
             }
           ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Reservar del lunes 29 de marzo al jueves 1 de abril (3 noches). Habitación triple para 3 personas.",
-          "costs": [],
+          "bookingStatus": "ready",
+          "bookingDetail": "Reservado del lunes 29 de marzo al jueves 1 de abril (3 noches). Total para los tres: 1.435.669 COP.",
+          "costs": [
+            {
+              "item": "Hotel en Florencia, 3 noches (parte por persona de 1.435.669 COP)",
+              "amount": 478556,
+              "currency": "COP",
+              "perPerson": true
+            }
+          ],
           "reservation": "",
           "bring": [],
           "dontBring": [],
@@ -2248,7 +2260,7 @@
         ]
       },
       "perPersonTotalEUR": 30,
-      "perPersonTotalCOP": 112860
+      "perPersonTotalCOP": 591416
     },
     {
       "date": "2027-03-30",
@@ -2265,8 +2277,8 @@
         "lng": 11.256
       },
       "hotel": {
-        "name": "Florencia: hotel por elegir (3 opciones)",
-        "group": "Florencia (Santa Maria Novella)"
+        "name": "Hotel Canada",
+        "group": "Florencia (San Lorenzo)"
       },
       "events": [
         {
@@ -2281,12 +2293,12 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "A pie desde la estación, unos 6 min.",
+          "description": "A pie desde el hotel, unos 4 min.",
           "from": {
-            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
-            "query": "Santa Maria Novella, Firenze",
-            "lat": 43.7752,
-            "lng": 11.247
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
           },
           "to": {
             "name": "Catedral de Florencia (Duomo)",
@@ -2296,7 +2308,7 @@
           },
           "travel": {
             "mode": "walk",
-            "durationMin": 6,
+            "durationMin": 4,
             "notes": "",
             "inferred": true
           },
@@ -2528,8 +2540,8 @@
         "lng": 11.2553
       },
       "hotel": {
-        "name": "Florencia: hotel por elegir (3 opciones)",
-        "group": "Florencia (Santa Maria Novella)"
+        "name": "Hotel Canada",
+        "group": "Florencia (San Lorenzo)"
       },
       "events": [
         {
@@ -2544,12 +2556,12 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "A pie desde Santa Maria Novella, unos 12 min.",
+          "description": "A pie desde el hotel, unos 11 min.",
           "from": {
-            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
-            "query": "Santa Maria Novella, Firenze",
-            "lat": 43.7752,
-            "lng": 11.247
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
           },
           "to": {
             "name": "Galería Uffizi",
@@ -2559,7 +2571,7 @@
           },
           "travel": {
             "mode": "walk",
-            "durationMin": 12,
+            "durationMin": 11,
             "notes": "",
             "inferred": true
           },
@@ -2757,10 +2769,10 @@
           "flags": [],
           "description": "Vista de la ciudad al atardecer. Llevar abrigo: refresca al anochecer.",
           "from": {
-            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
-            "query": "Santa Maria Novella, Firenze",
-            "lat": 43.7752,
-            "lng": 11.247
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
           },
           "to": {
             "name": "Piazzale Michelangelo",
@@ -2837,7 +2849,7 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-04-01-00",
-          "start": "10:15",
+          "start": "10:00",
           "end": "11:00",
           "inferred": true,
           "title": "Check-out y traslado al aeropuerto de Florencia",
@@ -2845,12 +2857,12 @@
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Check-out en el hotel de Florencia y traslado al aeropuerto con casi 2 h de margen antes del vuelo.",
+          "description": "Check-out hasta las 10:00 en el Hotel Canada y traslado al aeropuerto con casi 2 h de margen antes del vuelo.",
           "from": {
-            "name": "Hotel en Florencia (Santa Maria Novella, por elegir)",
-            "query": "Santa Maria Novella, Firenze",
-            "lat": 43.7752,
-            "lng": 11.247
+            "name": "Hotel Canada (Florencia)",
+            "query": "Borgo San Lorenzo 14, 50123 Firenze",
+            "lat": 43.7738,
+            "lng": 11.2547
           },
           "to": {
             "name": "Aeropuerto de Florencia Peretola (FLR)",

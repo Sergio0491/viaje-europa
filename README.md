@@ -32,15 +32,15 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 - **USD → EUR:** 0.85, aproximado a partir del tiquete de Avianca (3.185 COP/USD). Está en `USD_TO_EUR`.
   Los precios de Civitatis están en US$ por persona (tarifa "desde") y se convierten con esta tasa.
 - **Totales por persona:** suman una comida estimada por día (`foodBudgetEUR`) más las entradas y
-  tiquetes por persona. **El hospedaje no se suma**: los hoteles aún no están elegidos y sus precios
-  aparecen en la descripción del evento de check-in.
+  tiquetes por persona. Los hoteles (Roma 2.425.914 COP y Florencia 1.435.669 COP, total para los tres)
+  se suman en el día del check-in. Lo pagado en pesos solo entra en el total en COP.
 
 ## Estados de reserva
 
 | Estado | Significado |
 |---|---|
-| `ready` | Confirmado (vuelos Avianca) |
-| `needs_reservation` | Hay que reservar (hoteles, trenes, vuelos internos, visitas guiadas) o pedir boleto gratuito (celebraciones del Papa en la basílica) |
+| `ready` | Confirmado (vuelos Avianca y hoteles de Roma y Florencia) |
+| `needs_reservation` | Hay que reservar (trenes, vuelos internos, visitas guiadas) o pedir boleto gratuito (celebraciones del Papa en la basílica) |
 | `needs_ticket` | Falta comprar entrada (Casa Batlló, solo con audioguía) |
 | `walk_in` | Entrada libre o sin reserva (Misa de Pascua, Urbi et Orbi, Regina Caeli, Vía Crucis) |
 
@@ -56,7 +56,7 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 
 - Dirección exacta de la casa de la hija de doña Bernarda en Barcelona.
 - Comprar vuelo Barcelona → Roma (25 mar, por la mañana), tren Roma → Florencia (29 mar, por la tarde) y vuelo directo Florencia → Barcelona (1 abr).
-- Elegir hotel en Roma (25 al 29 mar) y Florencia (29 mar al 1 abr) (las tres opciones de cada ciudad están en su check-in).
+- Confirmar con los hoteles (Viale Giulio Cesare Guest House y Hotel Canada) horarios, maletas y ascensor.
 - Pedir los boletos gratuitos de la Pasión del Señor y la Vigilia Pascual, y revisar si la Misa de Pascua pide boleto en 2027.
 - Confirmar horarios de Semana Santa 2027 cuando el Vaticano los publique.
 - Verificar ETIAS/EES y el seguro de viaje con cobertura Schengen.

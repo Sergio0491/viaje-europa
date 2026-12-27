@@ -43,7 +43,7 @@ PLACES = {
     "FCO": ("Aeropuerto Fiumicino (FCO)", "Aeropuerto Leonardo da Vinci Fiumicino", 41.8003, 12.2389),
     "FLR": ("Aeropuerto de Florencia Peretola (FLR)", "Aeropuerto Firenze Peretola", 43.8100, 11.2051),
     "CASA_BCN": ("Casa de la hija de doña Bernarda", "Barcelona centro (dirección por confirmar)", 41.3874, 2.1686),
-    "HOTEL_ROMA": ("Hotel en Roma (Borgo/Prati, por elegir)", "Borgo Pio, Roma", 41.9028, 12.4585),
+    "HOTEL_ROMA": ("Viale Giulio Cesare Guest House (Roma)", "Viale Giulio Cesare 183, 00192 Roma", 41.9092, 12.4577),
     "SAN_PEDRO": ("Plaza de San Pedro", "Plaza de San Pedro, Ciudad del Vaticano", 41.9022, 12.4539),
     "SAN_PEDRO_BASI": ("Basílica de San Pedro", "Basílica de San Pedro, Ciudad del Vaticano", 41.9022, 12.4577),
     "MUSEOS_VAT": ("Museos Vaticanos", "Museos Vaticanos, Ciudad del Vaticano", 41.9065, 12.4536),
@@ -53,7 +53,7 @@ PLACES = {
     "TREVI": ("Fontana di Trevi", "Fontana di Trevi, Roma", 41.9009, 12.4833),
     "PANTEON": ("Panteón", "Panteón, Roma", 41.8986, 12.4769),
     "NAVONA": ("Piazza Navona", "Piazza Navona, Roma", 41.8992, 12.4731),
-    "HOTEL_FLO": ("Hotel en Florencia (Santa Maria Novella, por elegir)", "Santa Maria Novella, Firenze", 43.7752, 11.2470),
+    "HOTEL_FLO": ("Hotel Canada (Florencia)", "Borgo San Lorenzo 14, 50123 Firenze", 43.7738, 11.2547),
     "SMN": ("Estación Firenze Santa Maria Novella", "Stazione Firenze Santa Maria Novella", 43.7762, 11.2483),
     "UFFIZI": ("Galería Uffizi", "Galleria degli Uffizi, Firenze", 43.7677, 11.2553),
     "DUOMO_FLO": ("Catedral de Florencia (Duomo)", "Duomo di Firenze", 43.7731, 11.2560),
@@ -165,8 +165,8 @@ def day(date, city, title, summary, center, hotel, food, events, day_flags=(), b
 
 
 HOTEL_CASA = {"name": "Casa de la hija de doña Bernarda", "group": "Casa de la hija (Barcelona)"}
-HOTEL_ROMA = {"name": "Roma: hotel por elegir (3 opciones)", "group": "Roma (Borgo / Prati)"}
-HOTEL_FLO = {"name": "Florencia: hotel por elegir (3 opciones)", "group": "Florencia (Santa Maria Novella)"}
+HOTEL_ROMA = {"name": "Viale Giulio Cesare Guest House", "group": "Roma (Prati)"}
+HOTEL_FLO = {"name": "Hotel Canada", "group": "Florencia (San Lorenzo)"}
 HOTEL_MIL = {"name": "Milán: hotel por elegir (3 opciones)", "group": "Milán (Centrale)"}
 EN_TRANSITO = {"name": "En tránsito (sin hotel)", "group": "En tránsito"}
 
@@ -379,7 +379,7 @@ day(
             dur=120,
             notes="Vuelo directo de unas 2 h (Vueling o ITA, por confirmar).",
             detail="Por comprar. Vuelo directo BCN–FCO para los tres, por la mañana. Precio por cotizar.",
-            desc="Horario deseado, no confirmado: buscar un vuelo que llegue antes de las 13:00 para aprovechar la tarde. Es Jueves Santo y los precios suben. Desde Fiumicino, el tren Leonardo Express llega a Termini en unos 32 min; el taxi a Borgo cuesta una tarifa fija de aprox. 50 €.",
+            desc="Horario deseado, no confirmado: buscar un vuelo que llegue antes de las 13:00 para aprovechar la tarde. Es Jueves Santo y los precios suben. Desde Fiumicino, el tren Leonardo Express llega a Termini en unos 32 min; desde ahí, la línea A del metro va directo a Ottaviano, la estación del hotel.",
             flags=[F("VUELO_SIN_COMPRAR", "high", "Vuelo Barcelona → Roma del 25 de marzo sin comprar. El horario es el deseado: ajustar el día cuando se compre.")],
         ),
         E(
@@ -392,20 +392,21 @@ day(
             to=P("HOTEL_ROMA"),
             mode="taxi",
             dur=50,
-            notes="Taxi de tarifa fija aprox. 50 € (o Leonardo Express a Termini y luego metro).",
+            notes="Taxi oficial o Leonardo Express a Termini y metro línea A hasta Ottaviano. La tarifa fija (55 € por carro) es para dentro de las Murallas Aurelianas: preguntar antes de subir cuánto cobran hasta Prati.",
             detail="Sin reserva.",
-            desc="Llegar al hotel de Borgo o Prati y dejar las maletas. Si la habitación no está lista, pedir que las guarden.",
+            desc="El hotel está en Viale Giulio Cesare 183, piso 4, a unos 5 min a pie del metro Ottaviano.",
         ),
         E(
             "14:00",
             "16:30",
-            "Check-in en hotel de Roma (elegir 1 de 3 opciones), almuerzo y descanso",
+            "Check-in en Viale Giulio Cesare Guest House, almuerzo y descanso",
             "hotel",
-            "needs_reservation",
+            "ready",
             to=P("HOTEL_ROMA"),
-            detail="Reservar del jueves 25 al lunes 29 de marzo (4 noches). Habitación triple para 3 personas.",
-            desc="Opción 1: Pensión BoRooms (Borgo Pio 203), desde unos 77 € por noche; habitación estándar para 3, 17 m², con cocina, a unos 600 m de San Pedro. Opción 2: Borgo Pio 91, desde unos 87 € por noche; apartamento a pocos pasos de la plaza (confirmar que la capacidad sea para 3). Opción 3: Trianon Borgo Pio Aparthotel (Piazza delle Vaschette 13), desde unos 190 € por noche; apartamentos con cocina y desayuno en la terraza con vista a la cúpula. Precios de noviembre y diciembre de 2026 para otras fechas: en Semana Santa suben. Confirmar cancelación gratuita.",
-            flags=[F("HOTEL_SIN_RESERVA", "high", "Hotel de Roma sin reservar. Es la reserva más urgente por la alta demanda de Semana Santa.")],
+            detail="Reservado del jueves 25 al lunes 29 de marzo (4 noches). Total para los tres: 2.425.914 COP.",
+            desc="Viale Giulio Cesare 183, piso 4, barrio Prati. Check-in de 14:00 a 23:59 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Hay ascensor, aunque una reseña dice que queda un tramo de escaleras. Preguntar cómo se entra de noche: el viernes y el sábado se vuelve cerca de la medianoche.",
+            costs=[C("Hotel en Roma, 4 noches (parte por persona de 2.425.914 COP)", 808638, "COP")],
+            flags=[F("HOTEL_CONFIRMAR", "low", "Confirmar con el hotel la entrada de noche y que guarden las maletas el lunes 29.")],
         ),
         E(
             "17:00",
@@ -416,7 +417,7 @@ day(
             to=P("TREVI"),
             mode="taxi",
             dur=15,
-            notes="Taxi desde Borgo hasta Trevi, unos 15 min. Entre las tres paradas se va a pie, unos 2 km en total.",
+            notes="Taxi desde el hotel hasta Trevi, unos 15 min; también hay metro línea A de Ottaviano a Barberini y unos 8 min a pie. Entre las tres paradas se va a pie, unos 2 km en total.",
             detail="Sin reserva. El Panteón se ve por fuera; entrar cobra aparte y puede tener otro horario en Semana Santa.",
             desc="Paseo por el centro empezando en la Fontana de Trevi, con descanso en cada parada. Llevar monedas para la fuente. Alternativa: el Papa celebra la Misa de la Cena del Señor (en 2026 fue a las 17:30 en San Juan de Letrán); pide boleto gratuito y ese día hay que llegar con mucho margen.",
         ),
@@ -437,7 +438,7 @@ day(
         E(
             "09:30",
             "14:30",
-            "Mañana libre y almuerzo en Borgo",
+            "Mañana libre y almuerzo en Prati",
             "libre",
             "na",
             to=P("HOTEL_ROMA"),
@@ -453,7 +454,7 @@ day(
             frm=P("HOTEL_ROMA"),
             to=P("SAN_PEDRO_BASI"),
             mode="walk",
-            dur=12,
+            dur=18,
             detail="Sin reserva.",
             desc="Llegar con 1 h 30 min de anticipación: la basílica se llena y los controles toman tiempo.",
         ),
@@ -505,7 +506,7 @@ day(
             to=P("HOTEL_ROMA"),
             mode="taxi",
             dur=30,
-            notes="Caminar hasta fuera de la zona cerrada y tomar taxi, o metro desde Cavour con cambio en Termini.",
+            notes="Metro desde Cavour con cambio en Termini hasta Ottaviano, si sigue abierto a esa hora; si no, caminar hasta fuera de la zona cerrada y tomar taxi.",
             detail="Sin reserva.",
             desc="Salir sin afán: mucha gente se va al mismo tiempo. Acordar un punto de encuentro por si alguien se separa.",
         ),
@@ -533,7 +534,7 @@ day(
             to=P("COLISEO"),
             mode="metro",
             dur=35,
-            notes="Metro línea A hasta Termini y línea B hasta Colosseo, unos 35 min con la caminata.",
+            notes="Metro línea A desde Ottaviano hasta Termini y línea B hasta Colosseo, unos 35 min con la caminata.",
             detail="Sin reserva.",
             desc="Llegar 15 min antes del tour.",
         ),
@@ -596,9 +597,9 @@ day(
             frm=P("HOTEL_ROMA"),
             to=P("SAN_PEDRO"),
             mode="walk",
-            dur=12,
+            dur=15,
             detail="Sin reserva.",
-            desc="A pie desde Borgo. Hay mucha gente y controles de seguridad.",
+            desc="A pie desde el hotel, unos 15 min. Hay mucha gente y controles de seguridad.",
         ),
         E(
             "10:15",
@@ -630,7 +631,7 @@ day(
         E(
             "13:30",
             "15:00",
-            "Almuerzo y descanso en Borgo",
+            "Almuerzo y descanso en Prati",
             "libre",
             "na",
             detail="Sin reserva.",
@@ -652,14 +653,14 @@ day(
     30,
     [
         E(
+            "09:30",
             "10:00",
-            "11:00",
             "Check-out y maletas guardadas en el hotel",
             "hotel",
             "na",
             to=P("HOTEL_ROMA"),
             detail="Sin reserva.",
-            desc="Dejar las maletas en la recepción: en la plaza no se puede entrar con equipaje grande. Preguntar al reservar si el hotel las guarda, sobre todo si es un apartamento.",
+            desc="El check-out es hasta las 10:00. Dejar las maletas en la recepción: en la plaza no se puede entrar con equipaje grande. Según portales de reservas el hotel las guarda; confirmarlo, y a qué hora se pueden recoger.",
         ),
         E(
             "12:00",
@@ -669,14 +670,14 @@ day(
             "walk_in",
             to=P("SAN_PEDRO"),
             mode="walk",
-            dur=12,
+            dur=15,
             detail="Entrada libre, sin boleto.",
             desc="Rezo del Regina Caeli del Lunes de Pascua con el Papa, al mediodía. Llegar antes de las 11:30. Es un acto religioso: no hay guía.",
         ),
         E(
             "12:45",
             "14:15",
-            "Almuerzo en Borgo y recoger maletas",
+            "Almuerzo en Prati y recoger maletas",
             "libre",
             "na",
             to=P("HOTEL_ROMA"),
@@ -693,7 +694,7 @@ day(
             to=P("TERMINI"),
             mode="taxi",
             dur=25,
-            notes="Taxi con las maletas, unos 25 min. También hay metro línea A.",
+            notes="Taxi con las maletas, unos 25 min. También hay metro línea A directo desde Ottaviano.",
             detail="Sin reserva.",
             desc="Llegar a Termini con 30 min de anticipación.",
         ),
@@ -715,13 +716,18 @@ day(
         E(
             "17:45",
             "18:15",
-            "Check-in en hotel de Florencia (elegir 1 de 3)",
+            "Check-in en Hotel Canada (Florencia)",
             "hotel",
-            "needs_reservation",
+            "ready",
+            frm=P("SMN"),
             to=P("HOTEL_FLO"),
-            detail="Reservar del lunes 29 de marzo al jueves 1 de abril (3 noches). Habitación triple para 3 personas.",
-            desc="Opción 1: Hotel Fiorita (Via Fiume 20), triple de 19 m² desde unos 103 € por noche, desayuno incluido, a 2 min a pie de la estación. Opción 2: Hotel Rosso 23 (Piazza Santa Maria Novella 21), triple desde unos 90 a 135 US$ en diciembre, a 5 min de la estación. Opción 3: Hotel Santa Maria Novella (Piazza Santa Maria Novella 1), triple superior desde unos 171 US$ por noche con impuestos, a 6 min a pie de la catedral.",
-            flags=[F("HOTEL_SIN_RESERVA", "high", "Hotel de Florencia sin reservar.")],
+            mode="walk",
+            dur=10,
+            notes="A pie desde la estación, unos 600 m. Con maletas y cansancio, mejor taxi.",
+            detail="Reservado del lunes 29 de marzo al jueves 1 de abril (3 noches). Total para los tres: 1.435.669 COP.",
+            desc="Borgo San Lorenzo 14, a unos 250 m de la Catedral. Check-in de 13:00 a 21:00 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Si el tren se atrasa, avisar: después de las 21:00 no reciben.",
+            costs=[C("Hotel en Florencia, 3 noches (parte por persona de 1.435.669 COP)", 478556, "COP")],
+            flags=[F("HOTEL_SIN_ASCENSOR", "medium", "Reseñas de 2016 dicen que el Hotel Canada no tiene ascensor y sí varios tramos de escaleras. Confirmarlo y pedir ayuda con las maletas para doña Bernarda.")],
         ),
     ],
     bring=["Billetes de tren impresos o en el celular", "Agua y sombrero"],
@@ -746,9 +752,9 @@ day(
             frm=P("HOTEL_FLO"),
             to=P("DUOMO_FLO"),
             mode="walk",
-            dur=6,
+            dur=4,
             detail="Sin reserva.",
-            desc="A pie desde la estación, unos 6 min.",
+            desc="A pie desde el hotel, unos 4 min.",
         ),
         E(
             "10:00",
@@ -809,9 +815,9 @@ day(
             frm=P("HOTEL_FLO"),
             to=P("UFFIZI"),
             mode="walk",
-            dur=12,
+            dur=11,
             detail="Sin reserva.",
-            desc="A pie desde Santa Maria Novella, unos 12 min.",
+            desc="A pie desde el hotel, unos 11 min.",
         ),
         E(
             "09:00",
@@ -877,7 +883,7 @@ day(
     20,
     [
         E(
-            "10:15",
+            "10:00",
             "11:00",
             "Check-out y traslado al aeropuerto de Florencia",
             "traslado",
@@ -888,7 +894,7 @@ day(
             dur=25,
             notes="Taxi al aeropuerto de Peretola, unos 25 min.",
             detail="Sin reserva.",
-            desc="Check-out en el hotel de Florencia y traslado al aeropuerto con casi 2 h de margen antes del vuelo.",
+            desc="Check-out hasta las 10:00 en el Hotel Canada y traslado al aeropuerto con casi 2 h de margen antes del vuelo.",
         ),
         E(
             "12:50",
@@ -1358,13 +1364,6 @@ day(
 BOOKING_LADDER = [
     {
         "when": "Ya mismo",
-        "title": "Hotel de Roma para Semana Santa (25 al 29 de marzo)",
-        "detail": "Son 4 noches, con alta demanda en Pascua. Elegir una de las 3 opciones y confirmar que la habitación sea triple y con cancelación gratuita.",
-        "href": "https://www.booking.com/",
-        "linkLabel": "Buscar en Booking",
-    },
-    {
-        "when": "Ya mismo",
         "title": "Boletos gratuitos para las celebraciones del Papa",
         "detail": "Piden boleto la Pasión del Señor (26 mar) y la Vigilia Pascual (27 mar), y el cupo es limitado. Revisar también la Misa de Pascua (28 mar): en 2026 no pidió boleto. Registrarse en la Prefectura de la Casa Pontificia y pedir cada boleto cuando el evento aparezca en su calendario.",
         "href": "https://eventi.pontificalisdomus.va/?lang=en-us",
@@ -1560,7 +1559,7 @@ DAY_TEMPLATE = """<!DOCTYPE html>
 
       <footer class="site-footer">
         Abrí cada evento (tocá la fila ▾) para ver mapa, ruta, costos y qué llevar.
-        · Totales por persona: comida estimada más entradas y tiquetes; el hospedaje no se suma.
+        · Totales por persona: comida estimada, entradas, tiquetes y hoteles. Lo pagado en pesos (Avianca y hoteles) solo aparece en el total en COP.
       </footer>
     </main>
     <script
