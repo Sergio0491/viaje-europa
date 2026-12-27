@@ -39,8 +39,8 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 
 | Estado | Significado |
 |---|---|
-| `ready` | Confirmado (vuelos Avianca y hoteles de Roma y Florencia) |
-| `needs_reservation` | Hay que reservar (trenes, vuelos internos, visitas guiadas) o pedir boleto gratuito (celebraciones del Papa en la basílica) |
+| `ready` | Confirmado (vuelos Avianca, Ryanair FR6341 y hoteles de Roma y Florencia) |
+| `needs_reservation` | Hay que reservar (tren, vuelo Florencia–Barcelona, visitas guiadas) o pedir boleto gratuito (celebraciones del Papa en la basílica) |
 | `needs_ticket` | Falta comprar entrada (Casa Batlló, solo con audioguía) |
 | `walk_in` | Entrada libre o sin reserva (Misa de Pascua, Urbi et Orbi, Regina Caeli, Vía Crucis) |
 
@@ -55,7 +55,7 @@ Esto escribe `data/itinerary.json` y las 21 páginas `dias/2027-03-21.html` a `d
 ## Pendientes antes de viajar
 
 - Dirección exacta de la casa de la hija de doña Bernarda en Barcelona.
-- Confirmar compra, hora y precio del vuelo Barcelona → Roma (Ryanair FR6341, 25 mar).
+- Anotar precio y equipaje del vuelo Barcelona → Roma (Ryanair FR6341, 25 mar, 18:35–20:30).
 - Comprar tren Roma → Florencia (29 mar, por la tarde) y vuelo directo Florencia → Barcelona (1 abr).
 - Confirmar con los hoteles (Viale Giulio Cesare Guest House y Hotel Canada) horarios, maletas y ascensor.
 - Pedir los boletos gratuitos de la Pasión del Señor y la Vigilia Pascual, y revisar si la Misa de Pascua pide boleto en 2027.

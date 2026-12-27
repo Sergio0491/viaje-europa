@@ -43,8 +43,8 @@
       },
       {
         "when": "Ya mismo",
-        "title": "Vuelos internos: Barcelona → Roma (FR6341) y Florencia → Barcelona",
-        "detail": "Ryanair FR6341 el jueves 25 de marzo (confirmar compra y hora) y vuelo Florencia–Barcelona el jueves 1 de abril (confirmar que sea directo). Comparar equipaje incluido.",
+        "title": "Vuelo Florencia → Barcelona (jueves 1 de abril)",
+        "detail": "Confirmar qué vuelos directos salen ese jueves. Comparar equipaje incluido.",
         "href": "https://www.vueling.com/",
         "linkLabel": "Ver Vueling"
       },
@@ -695,7 +695,7 @@
           "imageCredit": null,
           "id": "2027-03-25-00",
           "start": "09:00",
-          "end": "14:30",
+          "end": "15:00",
           "inferred": true,
           "title": "Mañana libre y almuerzo en casa",
           "category": "libre",
@@ -745,15 +745,15 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-25-01",
-          "start": "15:00",
-          "end": "15:45",
+          "start": "15:35",
+          "end": "16:20",
           "inferred": true,
           "title": "Traslado a El Prat",
           "category": "traslado",
           "track": "all",
           "endOfDay": false,
           "flags": [],
-          "description": "Pedir que los dejen en la Terminal 2, de donde sale Ryanair. La hora cambia si cambia la del vuelo.",
+          "description": "Pedir que los dejen en la Terminal 2, de donde sale Ryanair.",
           "from": {
             "name": "Casa de la hija de doña Bernarda",
             "query": "Barcelona centro (dirección por confirmar)",
@@ -801,21 +801,21 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-25-02",
-          "start": "18:00",
-          "end": "19:55",
-          "inferred": true,
+          "start": "18:35",
+          "end": "20:30",
+          "inferred": false,
           "title": "Vuelo Ryanair FR6341: Barcelona → Roma (Fiumicino)",
           "category": "vuelo",
           "track": "all",
           "endOfDay": false,
           "flags": [
             {
-              "code": "VUELO_HORA_POR_CONFIRMAR",
-              "severity": "high",
-              "message": "Confirmar la hora del FR6341 para el 25 de marzo en la reserva de Ryanair. Todo el día depende de ella."
+              "code": "EQUIPAJE_RYANAIR",
+              "severity": "medium",
+              "message": "Confirmar qué maletas incluye la tarifa de Ryanair y volver a revisar la hora unos días antes del viaje."
             }
           ],
-          "description": "Horario por confirmar: 18:00 a 19:55 es el que publica FlightMapper para los jueves desde el 29 de octubre de 2026, y este vuelo cambia de hora según el día. Revisar qué equipaje incluye la tarifa y hacer el check-in por internet: Ryanair cobra por hacerlo en el aeropuerto.",
+          "description": "Sale a las 18:35 y llega a las 20:30. Revisar qué equipaje incluye la tarifa y hacer el check-in por internet: Ryanair cobra por hacerlo en el aeropuerto.",
           "from": {
             "name": "Aeropuerto El Prat (BCN)",
             "query": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
@@ -832,7 +832,7 @@
             "mode": "flight",
             "durationMin": 115,
             "notes": "Vuelo directo de Ryanair, 1 h 55 min. Sale de la Terminal 2 de El Prat y llega a la Terminal 1 de Fiumicino.",
-            "inferred": true
+            "inferred": false
           },
           "participants": [
             {
@@ -851,20 +851,20 @@
               "going": true
             }
           ],
-          "bookingStatus": "needs_reservation",
-          "bookingDetail": "Vuelo elegido: Ryanair FR6341. Falta confirmar la compra, la hora y el precio.",
+          "bookingStatus": "ready",
+          "bookingDetail": "Ryanair FR6341. Falta anotar el precio y el equipaje incluido.",
           "costs": [],
           "reservation": "",
           "bring": [],
           "dontBring": [],
-          "source": "FR6341 indicado por la familia; horario de FlightMapper (consultado el 27 dic 2026)"
+          "source": "Vuelo y horario indicados por la familia (27 dic 2026)"
         },
         {
           "image": null,
           "imageCredit": null,
           "id": "2027-03-25-03",
-          "start": "20:30",
-          "end": "21:45",
+          "start": "21:05",
+          "end": "22:20",
           "inferred": true,
           "title": "Traslado al hotel en Roma",
           "category": "traslado",
@@ -919,8 +919,8 @@
           "image": null,
           "imageCredit": null,
           "id": "2027-03-25-04",
-          "start": "21:45",
-          "end": "22:30",
+          "start": "22:20",
+          "end": "23:00",
           "inferred": true,
           "title": "Check-in en Viale Giulio Cesare Guest House y cena ligera",
           "category": "hotel",
@@ -929,11 +929,11 @@
           "flags": [
             {
               "code": "HOTEL_CONFIRMAR",
-              "severity": "medium",
-              "message": "Avisar al hotel la llegada de noche del jueves. Confirmar también la entrada de noche y que guarden las maletas el lunes 29."
+              "severity": "high",
+              "message": "Avisar al hotel la llegada del jueves hacia las 22:20: recibe hasta las 23:59 y un atraso del vuelo puede complicarlo. Confirmar también la entrada de noche y que guarden las maletas el lunes 29."
             }
           ],
-          "description": "Viale Giulio Cesare 183, piso 4, barrio Prati. Check-in de 14:00 a 23:59 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Hay ascensor, aunque una reseña dice que queda un tramo de escaleras. Avisar al hotel que llegan hacia las 21:45. Preguntar cómo se entra de noche: el viernes y el sábado se vuelve cerca de la medianoche.",
+          "description": "Viale Giulio Cesare 183, piso 4, barrio Prati. Check-in de 14:00 a 23:59 y check-out hasta las 10:00, según portales de reservas: comprobar con la confirmación. Hay ascensor, aunque una reseña dice que queda un tramo de escaleras. Avisar al hotel que llegan hacia las 22:20: si el vuelo se atrasa más de hora y media, pasarían la hora límite. Preguntar cómo se entra de noche: el viernes y el sábado se vuelve cerca de la medianoche.",
           "from": null,
           "to": {
             "name": "Viale Giulio Cesare Guest House (Roma)",
